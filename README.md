@@ -87,7 +87,7 @@ pwsh -NoProfile -File .\scripts\build.ps1 -Apps photocraft
 
 请在 Issue 中注明软件、版本、操作路径和仍显示英文或译文不当的位置。提交修改前应运行校验，并在实际窗口中检查缺字和文字截断。
 
-可搭配独立的 [DesignCraft 仿 Illustrator 工作区与快捷键主题包](https://github.com/skystart233-code/designcraft-illustrator-theme)。该预设与本汉化补丁分开维护。
+可搭配独立的 [DesignCraft 仿 Illustrator 工作区与快捷键主题包](https://github.com/skystart233-code/designcraft-illustrator-theme)。该预设与本汉化补丁分开维护，其原记录测试版本为 0.17.2；此处未验证它在 0.22.0 的全部映射。
 
 ## 许可
 

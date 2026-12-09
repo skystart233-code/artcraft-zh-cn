@@ -13,7 +13,9 @@
       },
       "saved_file_bytes": 25568,
       "accessibility_nodes": 256,
-      "chinese_ui_screenshot_reviewed": true
+      "chinese_ui_screenshot_reviewed": true,
+      "closed_before_reopen": true,
+      "installed_executable_tested": true
     },
     "vectorcraft": {
       "version": "0.25.3",
@@ -24,7 +26,9 @@
       },
       "saved_file_bytes": 39534,
       "accessibility_nodes": 195,
-      "chinese_ui_screenshot_reviewed": true
+      "chinese_ui_screenshot_reviewed": true,
+      "closed_before_reopen": true,
+      "installed_executable_tested": true
     },
     "designcraft": {
       "version": "0.22.0",
@@ -40,9 +44,11 @@
         "swatches": true,
         "settings": true
       },
-      "saved_file_bytes": 446169,
+      "saved_file_bytes": 446170,
       "accessibility_nodes": 190,
-      "chinese_ui_screenshot_reviewed": true
+      "chinese_ui_screenshot_reviewed": true,
+      "closed_before_reopen": true,
+      "installed_executable_tested": true
     }
   }
 }
