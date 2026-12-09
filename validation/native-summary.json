@@ -1,21 +1,24 @@
 {
   "date": "2026-12-09",
   "platform": "Windows x86_64",
-  "scope": "Native smoke tests on local builds of the pinned sources and catalogs; CI release rebuilds run version, packaging and static checks.",
+  "release": "2026.12.09-r1",
+  "scope": "Downloaded GitHub release binaries tested locally, then installed with matching hashes. GUI tests did not run on CI runners.",
   "apps": {
     "photocraft": {
       "version": "0.24.4",
       "passed": true,
       "checks": {
-        "pixel_equal": true,
         "document_fields_equal": true,
-        "layers_equal": true
+        "layers_equal": true,
+        "pixel_equal": true
       },
-      "saved_file_bytes": 25568,
-      "accessibility_nodes": 256,
-      "chinese_ui_screenshot_reviewed": true,
       "closed_before_reopen": true,
-      "installed_executable_tested": true
+      "downloaded_ci_artifact_tested_locally": true,
+      "binary_sha256": "076e2fc836d1d694fed3bb99f32aeae14ddd3bd4620314a22e651a5ed41bc52f",
+      "installed_hash_matches_release": true,
+      "accessibility_nodes": 250,
+      "chinese_ui_screenshot_reviewed": true,
+      "saved_file_bytes": 25568
     },
     "vectorcraft": {
       "version": "0.25.3",
@@ -24,11 +27,13 @@
         "render_equal": true,
         "export_svg_parsed": true
       },
-      "saved_file_bytes": 39534,
+      "closed_before_reopen": true,
+      "downloaded_ci_artifact_tested_locally": true,
+      "binary_sha256": "7e9c36e7960af678f7d1c877dd3423713e314a5e141a23219fb6dff30f060be1",
+      "installed_hash_matches_release": true,
       "accessibility_nodes": 195,
       "chinese_ui_screenshot_reviewed": true,
-      "closed_before_reopen": true,
-      "installed_executable_tested": true
+      "saved_file_bytes": 39534
     },
     "designcraft": {
       "version": "0.22.0",
@@ -44,11 +49,13 @@
         "swatches": true,
         "settings": true
       },
-      "saved_file_bytes": 446170,
-      "accessibility_nodes": 190,
-      "chinese_ui_screenshot_reviewed": true,
       "closed_before_reopen": true,
-      "installed_executable_tested": true
+      "downloaded_ci_artifact_tested_locally": true,
+      "binary_sha256": "d88facd42b8f3f0d4dd66a65145c5dad735ee9588741a1f2a2739518ae4431e6",
+      "installed_hash_matches_release": true,
+      "accessibility_nodes": 188,
+      "chinese_ui_screenshot_reviewed": true,
+      "saved_file_bytes": 446171
     }
   }
 }

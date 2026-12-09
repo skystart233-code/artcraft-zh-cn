@@ -9,3 +9,5 @@
 请下载与软件名称对应的 ZIP，并核对 `SHA256SUMS.txt`。汉化的静态覆盖与本地文件操作验证见仓库 `docs/validation.md`。
 
 长提示仍包含机器辅助译稿，动态拼接文本、部分引擎错误、插件和在线内容可能显示英文。汉化不改变软件现有功能与文件兼容性。
+
+三个实际发布载荷已下载至 Windows 本机完成保存、关闭与重开验证，并核对 ZIP、载荷及 GitHub 资产摘要；本机安装哈希与发布载荷一致。[验证记录](https://github.com/skystart233-code/artcraft-zh-cn/blob/main/docs/validation.md)。

@@ -61,7 +61,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1
 
 ## 从源码构建
 
-需要 Windows x64、Python 3.12+、Rust 1.95.0 和 Visual Studio C++ 构建工具。首次构建会下载固定版本源码、字体及 Rust 依赖，并占用较多磁盘空间；建议在空间充足的盘上构建。
+需要 Windows x64、Python 3.12+、Rust 1.95.0 和 Visual Studio C++ 构建工具。首次构建会下载固定版本源码、字体及 Rust 依赖，可能耗时一小时以上，并占用较多磁盘空间；建议在空间充足的盘上构建。
 
 ```powershell
 rustup toolchain install 1.95.0 --profile minimal
