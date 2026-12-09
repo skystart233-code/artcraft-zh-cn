@@ -1,0 +1,27 @@
+ArtCraft Simplified Chinese community supplements, 2026.
+Local modifications and build/install helpers: skystart233-code, with AI assistance.
+License: MIT OR Apache-2.0. No claim of endorsement by Adobe or ArtCraft.
+
+Translation data is derived from the MIT OR Apache-2.0 Craft catalogs at the
+revisions recorded in manifest.json, plus new machine-assisted draft translations
+and semantically reviewed professional terminology. The longer draft messages
+have not all received a line-by-line review. Attribution and upstream notices are
+retained under third-party/. The upstream application code is not included in
+this Git repository; the build fetches the pinned, hash-checked official sources.
+
+Upstream projects:
+https://github.com/storytold/photocraft
+https://github.com/storytold/vectorcraft
+https://github.com/storytold/designcraft
+https://github.com/storytold/craft-i18n
+https://github.com/storytold/craft-fonts
+
+Public terminology references (no installed Adobe resources were accessed):
+https://helpx.adobe.com/cn/photoshop/using/layer-opacity-blending.html
+https://helpx.adobe.com/cn/illustrator/desktop/get-started/learn-the-basics/illustrator-tools-reference.html
+https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/pathfinder-panel-overview.html
+https://helpx.adobe.com/cn/indesign/desktop/print/preflight/create-and-manage-preflight-profiles.html
+
+Binary patches contain a locally rebuilt GUI executable of the exact compatible
+upstream version. Font licenses and application notices accompany each patch.
+The installed official CLI and other installation files are not replaced.

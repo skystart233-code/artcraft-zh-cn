@@ -1,0 +1,4402 @@
+[
+  {
+    "context": "",
+    "source": "  Close  ",
+    "files": [
+      "crates\\ui-egui\\src\\about.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "  New file  ",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\start_screen.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "  Open  ",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\start_screen.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "  Open sample magazine  ",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\start_screen.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "(Text Color)",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "(no attributes)",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "(no effects)",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs",
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "+ Add Version",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "A file per layout",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "A linked text file can't be relinked in the browser",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "About DesignCraft",
+    "files": [
+      "crates\\ui-egui\\src\\menus\\tree.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Absorb Ideographic Space at Line End",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Accept",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Accept All",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Across the Line:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Add",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Add Document…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Add Selection",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Add an object effect to the selected target",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Add at least one version.",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Add the selection",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Add to the name",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Added",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Adjust Layout",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Adjust Rotation",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Adjust Tsume",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Align On:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\tabs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Align Only First Line to Grid",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Align Stroke:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Align To",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Align to Baseline Grid",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Alignment:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "All Caps",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "All Classes",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\font_menu.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "All Inks",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\separations.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "All Spots to Process",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "All layouts in one PDF",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Along the Line:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Alternating Row Fills",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Angle",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Angle:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Appearance",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Apply",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Apply \"{name}\", Clear Overrides",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Apply Next Style",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Apply Style to Selection",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Apply To:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Apply to All Spreads",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Arrange",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Arrangement",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\datamerge.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Auto",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\flex.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Auto Align at Line Start/End",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Auto-Fit",
+    "files": [
+      "crates\\ui-egui\\src\\object_control.rs",
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Automatic Page Numbering",
+    "files": [
+      "crates\\ui-egui\\src\\section_options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Back",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Based On:",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Baseline Shift",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Basic Attributes",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Basic Blending",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Binding",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Bleed",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs",
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Bleed Marks",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Bleed and Slug",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Bleed, no marks",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Blending",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Body Rows",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Book Name:",
+    "files": [
+      "crates\\ui-egui\\src\\section_options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Break Link to Style",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Bundled",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Bunri-Kinshi",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Buttons act in interactive PDF export.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "CMYK",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Cancel",
+    "files": [
+      "crates\\ui-egui\\src\\section_options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Cancelled: the document the dialog was for has closed",
+    "files": [
+      "crates\\ui-egui\\src\\app\\file_dialogs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Cannot be edited",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Cap:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Cell Text",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Cell Type",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Cell edges",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\cell_stroke.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Change Case",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Character Styles",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Character:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Characters After Break:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Characters Before Break:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Check for Updates…",
+    "files": [
+      "crates\\ui-egui\\src\\menus\\tree.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Checked by default",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Checking",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\status_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Choices",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Choose Image…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Choose a link.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Choose at least one layout.",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Choose the folder holding the moved graphics",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Clear",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\font_menu.rs",
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Clear Overrides",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Clear overrides",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\cell_stroke.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Close",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\status_bar.rs",
+      "crates\\ui-egui\\src\\dock.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Collect objects with the Content Collector (B); place them with the Content Placer.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Color",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Color Group Options…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Color Mode",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Color Theme…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Color Type",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Color:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Colors and Inks: {process} process, {spot} spot",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Column Gutter",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Column Width",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Column spacing",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\datamerge.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Columns",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs",
+      "crates\\ui-egui\\src\\object_control.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Columns:",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Compress Images",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Constrain proportions",
+    "files": [
+      "crates\\ui-egui\\src\\object_control.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\flex.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Content:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Convert Points",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Convert Selection to Multi-State Object",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Convert Shape",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Convert to Text",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\notes.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Conveyor",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Copy the file into the document",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Corner",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Corner Options",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Corner Shape",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Corner Size",
+    "files": [
+      "crates\\ui-egui\\src\\object_control.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Create Flex Layout",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\flex.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Create New Layer",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\layers.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Create New Style",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Create New Style from Selection",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Create Table…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Create new style",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Crop Marks",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Custom",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs",
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Default",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Default Fill and Stroke (D)",
+    "files": [
+      "crates\\ui-egui\\src\\toolbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Default Rules",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs",
+      "crates\\ui-egui\\src\\panels\\library.rs",
+      "crates\\ui-egui\\src\\panels\\notes.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete All Guides on Spread",
+    "files": [
+      "crates\\ui-egui\\src\\canvas\\rulers.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete Character Style…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete Column",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete Condition",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\conditions.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete DTD",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete Layer",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\layers.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete Paragraph Style…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete Point(s)",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete Preset",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs",
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete Row",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete Swatch",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete Unused Layers",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\layers.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Delete Workspace",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\app_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "DesignCraft",
+    "files": [
+      "crates\\ui-egui\\src\\about.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "DesignCraft Updates",
+    "files": [
+      "crates\\ui-egui\\src\\updates_ui.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Digits",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Direction",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Distance",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Distance from Parent:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Distribute Rows Evenly",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Distribute ↔",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Distribute ↕",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Document",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Document Chapter Numbering",
+    "files": [
+      "crates\\ui-egui\\src\\section_options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Document Name",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Drop Cap Number of Lines",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Drop Cap One or More Characters",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Drop Shadow",
+    "files": [
+      "crates\\ui-egui\\src\\object_control.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Duplicate",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Duplicate Layer \"{name}\"",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\layers.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Duplicate version",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Edit \"{name}\"…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Edit Page",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Edit in Story Editor",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Effects",
+    "files": [
+      "crates\\ui-egui\\src\\object_control.rs",
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Effects for:",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Effects: Drop Shadow",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Embed",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Embedded",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Embedded images: {embedded}",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Enter a style name.",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Entire Publication",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Equal fixed heights for the selected rows; cell text may become overset.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Export PDF…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Export XML…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Export a PDF, IDML or package to share — no cloud account needed.",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\app_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Export to Folder",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Exported {n} files",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Facing Pages",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Feather Widths",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Files to export: {n}",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Fill",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs",
+      "crates\\ui-egui\\src\\taskbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Fill (X)",
+    "files": [
+      "crates\\ui-egui\\src\\toolbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Fill with Placeholder Text",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Filters:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\font_menu.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "First Spread",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\status_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Fit Text",
+    "files": [
+      "crates\\ui-egui\\src\\taskbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Fit frame height to text",
+    "files": [
+      "crates\\ui-egui\\src\\taskbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Fit to Width",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Fixed",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\flex.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Folder name",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Font Family:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Font Size",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Font Style",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\glyphs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Font Style:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Fonts: {used} in use, {missing} unavailable",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Footer Rows",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs.rs",
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Form Field",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Form Field Type",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Frame Fitting",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Gap Color:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Get help, share your layouts and shape what we build next.",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\start_screen.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Go To",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\notes.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Grab bag",
+    "files": [
+      "crates\\ui-egui\\src\\credits.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Gradient Stops",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Graphic…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Gray",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Grid Alignment:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Group",
+    "files": [
+      "crates\\ui-egui\\src\\taskbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Guides",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Gutter:",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Gyoudori:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "H:",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Hanging Type:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Header Rows",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs.rs",
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Height",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Hide Bar",
+    "files": [
+      "crates\\ui-egui\\src\\taskbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Hide Rulers",
+    "files": [
+      "crates\\ui-egui\\src\\canvas\\rulers.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Home",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\app_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Horizontal Scale",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Horizontal Scale:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Hyperlink from the selected text or frames",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Hyphenate",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Ignore",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Import File",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Import XML…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.",
+    "files": [
+      "crates\\ui-egui\\src\\shortcut_import.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "InDesign Shortcut Set (Show Set text)",
+    "files": [
+      "crates\\ui-egui\\src\\shortcuts_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Include Inside Edges",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Include Prefix when Numbering Pages",
+    "files": [
+      "crates\\ui-egui\\src\\section_options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Include Roman Characters",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Include when exporting",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Ink Limit",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\separations.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Ink Manager",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Insert Column",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Insert Page",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Insert Row",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Insert:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Inset",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Inset Spacing",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Installed",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Invalid value",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Invert",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Isolate Blending",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Join our Discord",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\start_screen.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Join the ArtCraft Discord",
+    "files": [
+      "crates\\ui-egui\\src\\about.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Join the ArtCraft Discord…",
+    "files": [
+      "crates\\ui-egui\\src\\menus\\tree.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Join the ArtCraft community",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\start_screen.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Join:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Justification",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\flex.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Keep the graphic in a file and link to it",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Kenten Type:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Kerning",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Keyboard Shortcuts",
+    "files": [
+      "crates\\ui-egui\\src\\shortcuts_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Kinsoku Set:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Kinsoku Type:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Knockout Group",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Landscape",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Language",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Large Sample Text Size",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\font_menu.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Last Spread",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\status_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Layer Options for \"{name}\"…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\layers.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Leader:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\tabs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Leading",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Leading Model:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Left/Right Position:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Limit",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\datamerge.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Line Break Options",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Line Spacing:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Lines:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Link status is unavailable.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Linked Stories",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Links and Images: {found} linked, {modified} changed, {missing} not found",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Liquid Page Rule",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Liquid Page Rule:",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Liquid guides",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Load DTD…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Load Swatches…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Load…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Lock Guides",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Lock Layer",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Magnification:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Make all settings the same",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\flex.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Margins",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Margins and Columns",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Medium Sample Text Size",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\font_menu.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Merge Cells",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Merge into Active Layer",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\layers.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Merge options",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\datamerge.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Minimize",
+    "files": [
+      "crates\\ui-egui\\src\\menus\\tree.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Minimum Scale:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Missing",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Miter Limit:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Mode:",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Modified",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Mojikumi Set:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "More ArtCraft apps",
+    "files": [
+      "crates\\ui-egui\\src\\about.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "More Options",
+    "files": [
+      "crates\\ui-egui\\src\\taskbar.rs",
+      "crates\\ui-egui\\src\\widgets.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Move",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Move Selection Here",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\layers.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Move to Group",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Multiline",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "N/A",
+    "files": [
+      "crates\\ui-egui\\src\\section_options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Name",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs",
+      "crates\\ui-egui\\src\\package_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\interactive.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Name with Color Value",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Name:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\conditions.rs",
+      "crates\\ui-egui\\src\\panels\\interactive.rs",
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New Article from Selection",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New Bookmark for This Page",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New Book…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New Color Group",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New Library…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New Note at Cursor",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\notes.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New Object Style…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New Swatch",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New Workspace…",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\app_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New condition name",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\conditions.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New group…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "New tag",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Next Spread",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\status_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No articles: exports follow page order.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No book open.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No bookmarks. They become the PDF outline.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No changes.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No conditions. Create one, then select text and click it to apply.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\conditions.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No contributor data was built into this copy.",
+    "files": [
+      "crates\\ui-egui\\src\\credits.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No data source",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\datamerge.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No document open",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No document.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No errors",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\status_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No hyperlinks. Select text or a frame, type a URL and click New.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No library open.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No matching commands",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\app_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No model credits were built into this copy.",
+    "files": [
+      "crates\\ui-egui\\src\\credits.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No notes in this document.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\notes.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No placed graphics.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No scripts. Add one below.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No spot inks",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "No text selected",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "None",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs",
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Normal",
+    "files": [
+      "crates\\ui-egui\\src\\toolbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Note text",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\notes.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "OBJECT",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "OK",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs",
+      "crates\\ui-egui\\src\\section_options.rs",
+      "crates\\ui-egui\\src\\updates_ui.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "OVERSET",
+    "files": [
+      "crates\\ui-egui\\src\\story_editor.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Object",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs",
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Object Constraints:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Object Style Options…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Offset",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Offset from Parent",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "On Release",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "On Release Action",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Opacity",
+    "files": [
+      "crates\\ui-egui\\src\\object_control.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Open",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Open source. No telemetry.",
+    "files": [
+      "crates\\ui-egui\\src\\about.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "OpenType",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Opening cancelled",
+    "files": [
+      "crates\\ui-egui\\src\\app\\opening.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Opening {name}…",
+    "files": [
+      "crates\\ui-egui\\src\\app\\opening.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Open…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Optical Margin Alignment",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\story.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Optical Margin Size",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\story.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Options",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Orientation",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Overprint Fill",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Overprint Stroke",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "PDF Preset:",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Packaged {count} files into {dir}",
+    "files": [
+      "crates\\ui-egui\\src\\menus\\run.rs",
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Page",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\status_bar.rs",
+      "crates\\ui-egui\\src\\dialogs.rs",
+      "crates\\ui-egui\\src\\package_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\interactive.rs",
+      "crates\\ui-egui\\src\\panels\\layers.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Page Information",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Page Numbering",
+    "files": [
+      "crates\\ui-egui\\src\\section_options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Page Size",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Page layout for print and screen — fast, open and scriptable.",
+    "files": [
+      "crates\\ui-egui\\src\\about.rs",
+      "crates\\ui-egui\\src\\chrome\\start_screen.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Page · PPI",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Page:",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Pages",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Pages:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Paragraph Borders and Shading…",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Paragraph Style:",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Paragraph Styles",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Paragraph alignment",
+    "files": [
+      "crates\\ui-egui\\src\\taskbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Parent Character Spacing:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Parent's Font",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Parent:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Part of the ArtCraft suite of open creative tools.",
+    "files": [
+      "crates\\ui-egui\\src\\about.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Pass csv, rows, or bytes from the control channel.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\datamerge.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Pin Bar Position",
+    "files": [
+      "crates\\ui-egui\\src\\taskbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Place",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Place the insertion point in a table, or create one.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Plays in EPUB export; print and PDF show the poster.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Portrait",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Position",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Position panel above text frame",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\tabs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Position:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Poster",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Preflight Panel…",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\status_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Preset Details",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Preset Name",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Preset name",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Preset saved.",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Preset:",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Preview",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs",
+      "crates\\ui-egui\\src\\toolbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Previous Spread",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\status_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Primary Text Frame",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Print Layer",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Print: marks + bleed",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Process",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Put each version in its own folder",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Quality ",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Quick Actions",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Quit DesignCraft",
+    "files": [
+      "crates\\ui-egui\\src\\menus\\tree.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "RGB",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Recent files",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\start_screen.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Recently Used",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\glyphs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Record",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\datamerge.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Records per page",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\datamerge.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Redefine Style",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Reject",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Reject All",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Release to Objects",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Relink to Folder",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Relink to Folder…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Relinked {count}",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Relink…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Remove",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Remove Conditions from Selection",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\conditions.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Remove version",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Render",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Rensuuji",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Repeat Header Rows",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Replace File?",
+    "files": [
+      "crates\\ui-egui\\src\\app\\file_dialogs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Required",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Reset",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\app_bar.rs",
+      "crates\\ui-egui\\src\\menus\\tree.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Reset Bar Position",
+    "files": [
+      "crates\\ui-egui\\src\\taskbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Reset Indents",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\tabs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Reverse the order",
+    "files": [
+      "crates\\ui-egui\\src\\credits.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Roman Word Break",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Rotate Roman Characters in Vertical Text",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Row Height",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Row spacing",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\datamerge.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Rows",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Ruby Overhang:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Ruby Type:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Ruby:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Rulers & Grids",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Run",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Sample",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\font_menu.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Save Document Preset",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Save Document Preset As:",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Save Preset",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs",
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Save Swatches for Exchange…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Saved to {path}",
+    "files": [
+      "crates\\ui-egui\\src\\shortcuts_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Scope:",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Screen",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Search",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\app_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Search commands",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\app_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Search fonts",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\font_menu.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Search styles and commands…",
+    "files": [
+      "crates\\ui-egui\\src\\menus\\quick_apply.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Search: character or U+code",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\glyphs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Section Marker:",
+    "files": [
+      "crates\\ui-egui\\src\\section_options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Section Prefix:",
+    "files": [
+      "crates\\ui-egui\\src\\section_options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Select an object to make it a button.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Select an object.",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Select text or a text frame.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs",
+      "crates\\ui-egui\\src\\panels\\tabs.rs",
+      "crates\\ui-egui\\src\\panels\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Select text to apply a condition",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\conditions.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Select two or more objects (or a group) to make a multi-state object.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Separated by commas",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Separating…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\separations.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Set over the selected text; empty removes it.",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Settings for:",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Settings…",
+    "files": [
+      "crates\\ui-egui\\src\\menus\\tree.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Shading",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Shape:",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Share",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\app_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show",
+    "files": [
+      "crates\\ui-egui\\src\\credits.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show / hide text with this condition",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\conditions.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show All Menu Items",
+    "files": [
+      "crates\\ui-egui\\src\\menus\\bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show Baseline Grid",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show Document Grid",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show Favorites Only",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\font_menu.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show Guides",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show Layer",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show Parent Page Overlay",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show Problems Only",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show Recently Added",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\font_menu.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show Rulers",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show Similar Fonts",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\font_menu.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show Tag Markers",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show in the text",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Show the Typography panel",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Shows the plates the exported PDF prints.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\separations.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Shrink Ruby Width Automatically",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Similar to {family}",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\font_menu.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Size",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Size:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs",
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Skew (False Italic)",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Slug",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Small Caps",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Small Sample Text Size",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\font_menu.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Smart Guides",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Sort",
+    "files": [
+      "crates\\ui-egui\\src\\credits.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Source",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Space Between Paragraphs Using Same Style",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Spacing",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\flex.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Speed",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Split Note",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\notes.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Spot",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Spread",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Spreads",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Start #",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Start Page Numbering at:",
+    "files": [
+      "crates\\ui-egui\\src\\section_options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Start Section",
+    "files": [
+      "crates\\ui-egui\\src\\section_options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Start a new document",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\start_screen.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Status",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Story Editor",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Story Editor — {count} words",
+    "files": [
+      "crates\\ui-egui\\src\\story_editor.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Story {story} ← story {parent}",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Strikethrough",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Stroke",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Stroke (X)",
+    "files": [
+      "crates\\ui-egui\\src\\toolbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Stroke Behind Fill",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Stroke Type",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Stroke Weight",
+    "files": [
+      "crates\\ui-egui\\src\\object_control.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Structure",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Style Name:",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Style Settings:",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Style source",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Style:",
+    "files": [
+      "crates\\ui-egui\\src\\section_options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Styles panel",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Stylistic Set",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Subscript",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Substituted",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Superscript",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Suppress Text Wrap When Layer is Hidden",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Swap Fill and Stroke (Shift+X)",
+    "files": [
+      "crates\\ui-egui\\src\\toolbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Swatch Name",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Swatch Options…",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Synchronize",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Table",
+    "files": [
+      "crates\\ui-egui\\src\\credits.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Table Dimensions",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Table Style",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Tag the selection",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Tate-Chu-Yoko",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Tate-chu-yoko Digits:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Text",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Text Color",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Text Frame General Options",
+    "files": [
+      "crates\\ui-egui\\src\\object_style_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Text Frame Options",
+    "files": [
+      "crates\\ui-egui\\src\\taskbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Text Style",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "The document has one layout: all its pages are exported.",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "The library is empty. Select objects and Add Selection.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "The selected fonts have no OpenType features.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "The structure is valid.",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "This story was edited in the layout: you'll be asked before those edits are replaced",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Tint",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\options.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Tint:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs",
+      "crates\\ui-egui\\src\\object_style_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs",
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Toggle double column",
+    "files": [
+      "crates\\ui-egui\\src\\toolbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Track Changes in All Stories",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Tracking",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Transform",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Transition",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Transitions play in interactive PDF (full-screen mode).",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Type",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\cell_stroke.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Type:",
+    "files": [
+      "crates\\ui-egui\\src\\package_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\cell_stroke.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Typography",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Underline",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Ungroup",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\object.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Ungroup Color Group",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\swatches.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Units",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Unlink",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Unmerge",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\table.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Untag Selection",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Up/Down Position:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Update",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Update Numbering",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Update check is not supported in the web browser.",
+    "files": [
+      "crates\\ui-egui\\src\\updates_ui.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Use Global Light",
+    "files": [
+      "crates\\ui-egui\\src\\effects_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Use OpenType Pro Ruby Glyphs",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Use Paragraph Gyoudori",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Validate",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\interactive.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Variable Font",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Version",
+    "files": [
+      "crates\\ui-egui\\src\\about.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Vertical Scale",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\text.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Vertical Scale:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "View Options",
+    "files": [
+      "crates\\ui-egui\\src\\toolbar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "W:",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Warichu",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Warichu Size:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Weight",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\typography.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Weight:",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs\\style_cjk.rs",
+      "crates\\ui-egui\\src\\object_style_dialog.rs",
+      "crates\\ui-egui\\src\\panels\\cell_stroke.rs",
+      "crates\\ui-egui\\src\\panels\\properties\\object_panels.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Welcome to DesignCraft",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\start_screen.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Width",
+    "files": [
+      "crates\\ui-egui\\src\\new_document.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Wrap Content",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\flex.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "X:",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs",
+      "crates\\ui-egui\\src\\panels\\tabs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "Y:",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\control_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "[Basic] (working) ▾",
+    "files": [
+      "crates\\ui-egui\\src\\chrome\\status_bar.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "[Custom]",
+    "files": [
+      "crates\\ui-egui\\src\\export_batch_dialog.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "[No Group]",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\styles.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "[None]",
+    "files": [
+      "crates\\ui-egui\\src\\dialogs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "discord.gg/artcraft — help, feedback and show-and-tell",
+    "files": [
+      "crates\\ui-egui\\src\\about.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "not separated",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\separations.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "unused",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "{contributors} contributors · {commits} commits",
+    "files": [
+      "crates\\ui-egui\\src\\credits.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "{count} characters don't fit",
+    "files": [
+      "crates\\ui-egui\\src\\story_editor.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "{count} glyphs — click to insert at the text cursor",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\glyphs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "{count} shortcuts are reserved by the system and were left out.",
+    "files": [
+      "crates\\ui-egui\\src\\shortcut_import.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "{name}: {count} step(s) done",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\library.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "“{file}” already exists. Do you want to replace it?",
+    "files": [
+      "crates\\ui-egui\\src\\app\\file_dialogs.rs"
+    ]
+  },
+  {
+    "context": "",
+    "source": "⚠ out of date",
+    "files": [
+      "crates\\ui-egui\\src\\panels\\properties\\links.rs"
+    ]
+  }
+]

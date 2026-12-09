@@ -1,0 +1,10 @@
+_work/
+dist/
+bin/
+*.exe
+*.zip
+*.log
+__pycache__/
+.venv/
+*.token
+local-settings*

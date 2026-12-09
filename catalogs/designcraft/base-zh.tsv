@@ -1,0 +1,2160 @@
+# Chinese baseline from storytold/designcraft v0.22.0. MIT OR Apache-2.0.
+	  Close  	  关闭  
+	  New file  	  新建文件  
+	  OK  	  确定  
+	  Open  	  打开  
+	  Open sample magazine  	  打开示例杂志  
+	 (auto)	（自动）
+	(Paragraph Font)	(段落字体)
+	(Text Color)	（文本颜色）
+	(Top Level)	(顶层)
+	(import)	(导入)
+	(no attributes)	（无属性）
+	(no effects)	(无效果)
+	1 Parent Character	1个基础字符
+	1 Ruby Character	1个注音字符
+	1 Ruby Character Aki	1注音字符间距
+	1-2-1 (JIS) Rule	1-2-1 (JIS) 规则
+	1-2-1 Aki	1-2-1 间距
+	1/2 Parent Character	1/2个基础字符
+	1/2 Ruby Character	1/2个注音字符
+	A PNG or JPEG file; left empty, the first page is the cover.	PNG 或 JPEG 文件；留空时第一页即为封面。
+	About DesignCraft	关于 DesignCraft
+	Above/Right	上/右
+	Absolute Colorimetric	绝对比色
+	Absolute Numbering (instead of Section Numbering)	绝对页码（而非章节页码）
+	Absorb Ideographic Space at Line End	行尾吸收全角空格
+	Accept	接受
+	Accept All	全部接受
+	Accept All Changes	接受所有更改
+	Accept Change	接受更改
+	Across the Line:	垂直于行：
+	Activate Document	激活文档
+	Actual Size	实际大小
+	Add	添加
+	Add Anchor	添加锚点
+	Add Anchor Point	添加锚点
+	Add CMYK Swatch	添加 CMYK 色板
+	Add Document	添加文档
+	Add Document…	添加文档…
+	Add Hyphenation Exception	添加断字例外
+	Add Item	添加项目
+	Add Page to Spread	添加页面至跨页
+	Add Selection	添加所选内容
+	Add Selection to Article	将选择添加到文章
+	Add Unnamed Colors	添加未命名颜色
+	Add an object effect to the selected target	为所选目标添加对象效果
+	Add and remove pages as the primary text frame's story grows and shrinks	随主文本框架内容增减自动添加或删除页面
+	Add the selection	添加选择
+	Add to Dictionary	添加到字典
+	Add to Flex Layout	添加到弹性布局
+	Add to Previous Spread	添加到上一个跨页
+	Add to Swatches	添加到色板
+	Added	已添加
+	Added Text (highlighted)	新增文本（高亮）
+	Added swatch	已添加色板
+	Address:	地址：
+	Adjust Layout	调整版面
+	Adjust Layout (objects follow the new page size)	调整版面（对象随页面尺寸调整）
+	Adjust Rotation	调整旋转
+	Adjust Tsume	调整字距压缩
+	Adjust page elements to document changes	根据文档更改调整页面元素
+	Adjustment When Ruby Is Longer Than Parent	注音长于基础文字时的调整
+	Advanced	高级
+	Advanced Character Formats	高级字符格式
+	Advanced Type	高级文字
+	After	段后
+	After First:	连字符前最少字符数：
+	After Page	页面后
+	Align	对齐
+	Align Center	居中对齐
+	Align From:	对齐自：
+	Align Left	左对齐
+	Align Left Edge	左边缘对齐
+	Align On:	对齐位置:
+	Align Only First Line to Grid	仅首行对齐网格
+	Align Right	右对齐
+	Align Stroke:	描边对齐：
+	Align away from spine	背向书脊对齐
+	Align bottom edges	底边缘对齐
+	Align center	居中对齐
+	Align horizontal centers	水平居中对齐
+	Align left	左对齐
+	Align left edges	左边缘对齐
+	Align right	右对齐
+	Align right edges	右边缘对齐
+	Align to Baseline Grid	对齐基线网格
+	Align to Key Object	对齐到关键对象
+	Align to Margins	对齐到边距
+	Align to Object Centers	对齐对象中心
+	Align to Object Edges	对齐对象边缘
+	Align to Page	对齐到页面
+	Align to Selection	对齐到所选对象
+	Align to Spread	对齐到跨页
+	Align to baseline grid	对齐基线网格
+	Align top edges	顶边缘对齐
+	Align towards spine	朝向书脊对齐
+	Align vertical centers	垂直居中对齐
+	Align:	对齐：
+	Alignment:	对齐：
+	All	全部
+	All Caps	全部大写
+	All Classes	所有分类
+	All Lines in Paragraph	段落中所有行
+	All Spots to Process	所有专色转四色
+	All records	全部记录
+	Allow Selected Spread to Shuffle	允许所选跨页随机排布
+	Allow Spread to Shuffle	允许跨页无序
+	Along the Line:	沿行方向：
+	Alpha Channel	Alpha 通道
+	Alt-click clears overrides	Alt-单击清除覆盖
+	Alternating Row Fills	交替行填色
+	Anchor Point(s)	锚点
+	Anchored Object	锚定对象
+	Anchored Object Options…	锚定对象选项…
+	Anchored Objects	锚定对象
+	Angle	角度
+	Angle:	角度：
+	Any Previous Level	任何上一级别
+	Anywhere	任意位置
+	Appearance	外观
+	Appearance of Black	黑色的外观
+	Applies to fill	应用于填色
+	Applies to text	应用于文本
+	Apply	应用
+	Apply "{name}", Clear Overrides	应用"{name}"，清除覆盖
+	Apply Attributes (Eyedropper	应用属性 (吸管
+	Apply Attributes (Eyedropper)	应用属性 (吸管)
+	Apply Bullets	应用项目符号
+	Apply Cell Style	应用单元格样式
+	Apply Character Style	应用字符样式
+	Apply Color	应用颜色
+	Apply Color (,)	应用颜色 (,)
+	Apply Condition	应用条件
+	Apply Gradient	应用渐变
+	Apply Gradient (.)	应用渐变 (.)
+	Apply Next Style	应用下一样式
+	Apply None	应用无色
+	Apply None (/)	应用无 (/)
+	Apply Normal	应用正常位置
+	Apply Numbers	应用编号
+	Apply Object Style	应用对象样式
+	Apply Paragraph Style	应用段落样式
+	Apply Parent	应用主页
+	Apply Parent to Pages	将父页面应用于页面
+	Apply Parent to Pages…	将主页应用于页面…
+	Apply Style to Selection	将样式应用于选区
+	Apply Style:	应用样式：
+	Apply Subscript	应用下标
+	Apply Superscript	应用上标
+	Apply Table Style	应用表样式
+	Apply To:	应用于：
+	Apply the changes; objects follow the new page size and margins	应用更改；对象跟随新的页面大小和边距
+	Apply to All Spreads	应用到所有跨页
+	Apply to Stroke	应用到描边
+	Arabic	阿拉伯语
+	Arrange	排列
+	Arrangement	排列
+	Art	画板
+	ArtCraft App Page…	ArtCraft 应用页面…
+	ArtCraft Website…	ArtCraft 网站…
+	Article Options	文章选项
+	Articles	文章
+	Ascent	上升高度
+	At End of Document	文档末尾
+	At Least	至少
+	At Start of Document	文档开头
+	At Start/End of Paragraph	在段落开头/结尾
+	Attributes	属性
+	Auto	自动
+	Auto Align at Line Start/End	行首/行尾自动对齐
+	Auto Leading:	自动行距：
+	Auto Rename	自动重命名
+	Auto Tate-chu-yoko Settings	自动纵中横设置
+	Auto-Collapse Iconic Panels	自动折叠图标面板
+	Auto-Fit	自动适合
+	Autocorrect	自动更正
+	Automatic Chapter Numbering	自动为章节编号
+	Automatic Page Numbering	自动编排页码
+	Back	返回
+	Balance Columns	平衡栏高
+	Balance Ragged Lines	平衡未对齐的行
+	Bar	短线
+	Barbed	倒钩
+	Base Color:	基准颜色:
+	Based On:	基于：
+	Baseline	基线
+	Baseline Grid	基线网格
+	Baseline Options	基线选项
+	Baseline Shift	基线偏移
+	Baseline Shift:	基线偏移：
+	Basic Attributes	基本属性
+	Basic Blending	基本混合
+	Basic Character Formats	基本字符格式
+	Basic Feather	基本羽化
+	Before	段前
+	Before Last:	连字符后最少字符数：
+	Before Page	页面前
+	Below/Left	下/左
+	Better Spacing	更好的间距
+	Between syllables (not only at spaces)	在音节之间（不仅在空格处）
+	Bevel	斜角
+	Bevel and Emboss	斜面和浮雕
+	Beveled Rectangle	斜角矩形
+	Bind to frame	绑定到框架
+	Binding:	装订方向：
+	Black	黑色
+	Black Circle	实心圆
+	Black Triangle	实心三角
+	Blank Document Presets	空白文档预设
+	Bleed	出血
+	Bleed Marks	出血标记
+	Bleed and Slug	出血和辅助信息区
+	Bleed:	出血：
+	Blending	混合
+	Blinds	百叶窗
+	Blue	蓝色
+	Body Rows	表体行
+	Bold	加粗
+	Book	书籍
+	Book Name:	书籍名称：
+	Bookmarks	书签
+	Border	边框
+	Both	两者
+	Both Sides	两侧
+	Bottom	底部
+	Bottom Edge:	下边缘：
+	Bottom Inset	底部内边距
+	Bottom Left Corner	左下角
+	Bottom Left:	左下：
+	Bottom Right Corner	右下角
+	Bottom Right:	右下：
+	Bottom:	下：
+	Bounding Box (All Layers)	边界框（所有图层）
+	Bounding Box (Visible Layers Only)	边界框（仅可见图层）
+	Box	方框
+	Break Link to Style	断开与样式的链接
+	Bring Forward	向前移动
+	Bring to Front	置于顶层
+	Brown	褐色
+	Bullet Character:	项目符号字符：
+	Bulleted & Numbered Lists	项目符号列表和编号列表
+	Bulleted List	项目符号列表
+	Bulleted and Numbered Lists	项目符号和编号列表
+	Bullets	项目符号
+	Bullets and Numbering	项目符号和编号
+	Bullets and Numbering…	项目符号和编号…
+	Bullseye	靶心
+	Bundled	内置
+	Bunri-Kinshi	分离禁止
+	Business Card	名片
+	Butt	平头
+	Buttons	按钮
+	Buttons act in interactive PDF export.	按钮在交互式 PDF 导出中起作用。
+	Buttons and Forms	按钮和表单
+	CMYK	CMYK
+	Can't Open the File	无法打开文件
+	Can't Place the File	无法置入文件
+	Cancel	取消
+	Cannot be edited	不可编辑
+	Cap Height	大写字母高度
+	Cap:	端点：
+	Captions	题注
+	Capture	捕捉
+	Case sensitive	区分大小写
+	Case:	大小写：
+	Cell Fill	单元格填色
+	Cell Options	单元格选项
+	Cell Stroke	单元格描边
+	Cell Style	单元格样式
+	Cell Style Options…	单元格样式选项…
+	Cell Text	单元格文本
+	Cell Type	单元格类型
+	Cell edges	单元格边缘
+	Center	居中
+	Center Content	内容居中
+	Center in frame	在框架中居中
+	Centered	居中
+	Centered tab	居中对齐制表符
+	Change	更改
+	Change All	全部更改
+	Change All (Object	全部更改 (对象
+	Change All (Object)	全部更改 (对象)
+	Change Case	更改大小写
+	Change Format Settings	更改格式设置
+	Change Format:	更改格式：
+	Change to:	更改为：
+	Change/Find	更改/查找
+	Changes	更改
+	Character	字符
+	Character Color	字符颜色
+	Character Formatting	字符格式
+	Character Formatting Controls	字符格式控制
+	Character Settings	字符设置
+	Character Style Options	字符样式选项
+	Character Style Options…	字符样式选项…
+	Character Style:	字符样式：
+	Character Styles	字符样式
+	Character Styles panel	字符样式面板
+	Character:	字符：
+	Characters	字符
+	Characters After Break:	换行后最少字符数：
+	Characters Before Break:	换行前最少字符数：
+	Characters:	字符数：
+	Check Box	复选框
+	Check Spelling…	拼写检查…
+	Checked by default	默认选中
+	Checking	正在检查
+	Chinese	中文
+	Choices	选项
+	Choke:	收缩：
+	Choose Image…	选择图像…
+	Choose a link.	选择一个链接。
+	Choose…	选择…
+	Circle	圆形
+	Circle - Solid	实心圆
+	Class:	类别：
+	Clear	清除
+	Clear All	全部清除
+	Clear Conveyor	清除传送带
+	Clear Frame Fitting Options	清除框架适合选项
+	Clear Overrides	清除覆盖
+	Clear Recent Files	清除最近的文件
+	Clear Transformations	清除变换
+	Clear overrides	清除覆盖
+	Clear specified attributes	清除指定的属性
+	Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	单击线条可将其包含或排除。双击选择所有外侧或所有内侧线条；三击选择或清除全部。
+	Click to pin the object relative to the page edge.	单击可将对象相对于页面边缘固定。
+	Clip to Frame	剪切到框架
+	Clipping Path	剪切路径
+	Clipping Path…	剪切路径…
+	Close	关闭
+	Close Book	关闭书籍
+	Close Library	关闭库
+	Close Other Panels in Group	关闭组中的其他面板
+	Close Path	闭合路径
+	Close Tab Group	关闭选项卡组
+	Close panel window	关闭面板窗口
+	Col ←	左侧插入列
+	Col →	右侧插入列
+	Collapse to Icons	折叠为图标
+	Collect	收集
+	Collect objects with the Content Collector (B); place them with the Content Placer.	使用内容收集器 (B) 收集对象；使用内容放置器放置它们。
+	Color	颜色
+	Color Group Options	颜色组选项
+	Color Group Options…	颜色组选项…
+	Color Mode:	颜色模式:
+	Color Picker	拾色器
+	Color Settings	颜色设置
+	Color Settings…	颜色设置…
+	Color Theme:	颜色主题：
+	Color Type:	颜色类型:
+	Color font	彩色字体
+	Color spectrum	色谱
+	Color:	颜色：
+	Colors and Inks	颜色和油墨
+	Column	栏
+	Column Gutter	栏间距
+	Column Rules	栏间线
+	Column Separator	列分隔符
+	Column Width	列宽
+	Column spacing	列间距
+	Columns	栏
+	Columns first	先列后行
+	Columns:	栏数：
+	Comb	梳状
+	Combo Box	组合框
+	Comma	逗号
+	Commercial Printing	商业印刷
+	Community & Project Links	社区与项目链接
+	Company:	公司：
+	Composer	排版器
+	Composer:	排版器：
+	Composition	排版
+	Compress images	压缩图像
+	Compression	压缩
+	Condition Options…	条件选项…
+	Conditions	条件
+	Constrain proportions	约束比例
+	Constrain proportions for width and height	约束宽高比例
+	Contact:	联系人：
+	Container	容器
+	Content	内容
+	Content Fitting	内容适合
+	Content In Front	内容置前
+	Content:	内容：
+	Contextual Alternates	上下文替代字形
+	Contextual Task Bar	上下文任务栏
+	Continue	继续
+	Continue Numbering	继续编号
+	Continue from Previous Number	从上一编号继续
+	Control	控制
+	Controlled by Parent	由父页面控制
+	Convert Bullets and Numbering to Text	将项目符号和编号转换为文本
+	Convert Cell Type	转换单元格类型
+	Convert Cell to Graphic Cell	将单元格转换为图形单元格
+	Convert Cell to Graphic Cell…	将单元格转换为图形单元格…
+	Convert Cell to Text Cell	将单元格转换为文本单元格
+	Convert Color	转换颜色
+	Convert Direction Point	转换方向点
+	Convert Note to Text	将注释转换为文本
+	Convert Point	转换点
+	Convert Point:	转换点：
+	Convert Points	转换点
+	Convert Selection to Multi-State Object	将选区转换为多状态对象
+	Convert Shape	转换形状
+	Convert Shape:	转换形状：
+	Convert Table to Text	将表格转换为文本
+	Convert Table to Text…	将表格转换为文本…
+	Convert Text to Table	将文本转换为表格
+	Convert Text to Table…	将文本转换为表格…
+	Convert Variable to Text	将变量转换为文本
+	Convert to Button	转换为按钮
+	Convert to Flex Layout	转换为弹性布局
+	Convert to Form Field	转换为表单域
+	Convert to Liquid Guide	转换为自适应参考线
+	Convert to Note	转换为注释
+	Convert to Object	转换为对象
+	Convert to Text	转换为文本
+	Conveyor	传送带
+	Copies:	份数：
+	Copy	复制
+	Copy Link(s	复制链接(
+	Copy Link(s) To…	复制链接至…
+	Corner	角
+	Corner Options…	角选项…
+	Corner Shape	角形状
+	Corner Size and Shape	角大小和形状
+	Corner Size and Shape:	角大小和形状：
+	Corners:	角点：
+	Count	数量
+	Count:	计数:
+	Cover	覆盖
+	Cover Image:	封面图像：
+	Create	创建
+	Create Alternate Layout	创建替代版面
+	Create Alternate Layout…	创建替代版面…
+	Create Flex Layout	创建弹性布局
+	Create Frame	创建框架
+	Create Guides…	创建参考线…
+	Create Line	创建线条
+	Create Merged Document…	创建合并文档…
+	Create New Layer	创建新图层
+	Create New Style	创建新样式
+	Create New Style from Selection	从所选内容创建新样式
+	Create Outlines	创建轮廓
+	Create Path	创建路径
+	Create Printing Instructions	创建打印说明
+	Create Table	创建表
+	Create Table…	创建表…
+	Create as a grid	创建为网格
+	Create new page	新建页面
+	Create new style	创建新样式
+	Croatian	克罗地亚语
+	Crop	裁剪
+	Crop Amount	裁剪量
+	Crop Marks	裁切标记
+	Crop to:	裁剪到：
+	Cross-Reference Format	交叉引用格式
+	Cross-Reference Formats	交叉引用格式
+	Cross-References	交叉引用
+	Crossed Diagonal Lines	交叉对角线
+	Current Page Number	当前页码
+	Cursor Key:	光标键：
+	Curved	曲线
+	Custom	自定义
+	Custom Page Size…	自定页面大小…
+	Custom Tracking/Kerning	自定义字距调整/字距微调
+	Cut	剪切
+	Cyan	青色
+	Czech	捷克语
+	Danish	丹麦语
+	Dark Green	深绿色
+	Dashed	虚线
+	Data Merge	数据合并
+	Data Merge Fields	数据合并字段
+	Decorative	装饰
+	Decrease Point Size	减小字号
+	Default	默认
+	Default Figure Style	默认数字样式
+	Default Fill and Stroke	默认填色和描边
+	Default Fill and Stroke (D)	默认填色和描边 (D)
+	Default Rules	默认规则
+	Default View:	默认视图：
+	Define Cross-Reference Format…	定义交叉引用格式…
+	Define Lists…	定义列表…
+	Define Text Variable…	定义文本变量…
+	Delete	删除
+	Delete All Guides on Spread	删除跨页上的所有参考线
+	Delete Anchor Point	删除锚点
+	Delete Article	删除文章
+	Delete Bookmark	删除书签
+	Delete Column	删除列
+	Delete Condition	删除条件
+	Delete DTD	删除 DTD
+	Delete Endnote	删除尾注
+	Delete Footnote	删除脚注
+	Delete Guide	删除参考线
+	Delete Hyperlink	删除超链接
+	Delete Item	删除项目
+	Delete Layer	删除图层
+	Delete List	删除列表
+	Delete Note	删除注释
+	Delete Page	删除页面
+	Delete Pages	删除页面
+	Delete Paragraph Style	删除段落样式
+	Delete Point(s)	删除点
+	Delete Preset	删除预设
+	Delete Row	删除行
+	Delete Spread	删除跨页
+	Delete Stroke Style	删除描边样式
+	Delete Swatch	删除色板
+	Delete Tab	删除制表符
+	Delete Table	删除表格
+	Delete Tag	删除标记
+	Delete Text	删除文本
+	Delete Text Variable	删除文本变量
+	Delete Unused Layers	删除未使用的图层
+	Delete Workspace	删除工作区
+	Delete Workspace…	删除工作区…
+	Delete selected pages	删除选定页面
+	Deleted	已删除
+	Depth:	深度：
+	Descent	下伸部
+	Deselect All	取消全选
+	DesignCraft	DesignCraft
+	DesignCraft Website…	DesignCraft 网站…
+	DesignCraft on GitHub…	DesignCraft 在 GitHub 上…
+	Desired	最佳
+	Desktop Printing	办公打印
+	Detach All Objects from Parent	从主页分离所有对象
+	Diagonal In Front	对角线置前
+	Diagonal Line from Top Left to Bottom Right	从左上到右下的对角线
+	Diagonal Line from Top Right to Bottom Left	从右上到左下的对角线
+	Diagonal Lines…	对角线…
+	Dialog	对话框
+	Dictionary	词典
+	Differs from this document	与此文档不同
+	Diffused	扩散
+	Digital Publishing	数字出版
+	Digits	数字
+	Digits:	数字：
+	Dimensions Include Stroke Weight	尺寸包括描边粗细
+	Direction	方向
+	Directional Feather	定向羽化
+	Discretionary Ligatures	自由连字
+	Dismiss	关闭
+	Display All Blacks Accurately	准确显示所有黑色
+	Display All Blacks as Rich Black	所有黑色显示为浓黑
+	Display Border if Paragraph Splits Across Frames/Columns	段落跨框架/栏拆分时显示边框
+	Display Performance	显示性能
+	Dissolve	溶解
+	Distance	距离
+	Distance from Parent:	与基础文字的距离：
+	Distance:	距离：
+	Distribute	分布
+	Distribute Columns Evenly	均匀分布列
+	Distribute ↔	水平分布
+	Distribute ↕	垂直分布
+	Do Not Align to Baseline Grid	不对齐基线网格
+	Do not Print or Export	不打印或导出
+	Dock Panel	停靠面板
+	Dock panel	停靠面板
+	Document	文档
+	Document Chapter Numbering	文档章节编号
+	Document Endnote Options…	文档尾注选项…
+	Document Footnote Options...	文档脚注选项…
+	Document Footnote Options…	文档脚注选项…
+	Document Grid	文档网格
+	Document Name	文档名称
+	Document Preferences	文档首选项
+	Document Presets	文档预设
+	Document Recovery Data	文档恢复数据
+	Document Setup	文档设置
+	Document Setup…	文档设置…
+	Document…	文档…
+	Don't show again	不再显示
+	Dotted	点线
+	Double Circle	双圆
+	Double Column	双栏
+	Draw Missing Glyphs from Fallback Fonts	用后备字体绘制缺失字形
+	Draw:	绘制：
+	Drop Cap Number of Lines	首字下沉行数
+	Drop Cap One or More Characters	首字下沉一个或多个字符
+	Drop Caps	首字下沉
+	Drop Caps and Nested Styles	首字下沉和嵌套样式
+	Drop Caps and Nested Styles…	首字下沉和嵌套样式…
+	Drop Chars	下沉字符数
+	Drop Lines	下沉行数
+	Drop Shadow	投影
+	Duplicate	重复
+	Duplicate Layer "{name}"	复制图层“{name}”
+	Duplicate Spread	复制跨页
+	Duplicate Spread at End of Document	在文档末尾复制跨页
+	Dutch: 2005 Reform	荷兰语：2005 年拼写改革
+	Dynamic Spelling	动态拼写
+	EPUB and HTML	EPUB 和 HTML
+	Edge	边缘
+	Edit	编辑
+	Edit "{name}"…	编辑"{name}"…
+	Edit Endnote	编辑尾注
+	Edit Note	编辑注释
+	Edit Page	编辑页面
+	Edit Parents	编辑主页
+	Edit Story	编辑文章
+	Edit in Story Editor	在文章编辑器中编辑
+	Edit page size	编辑页面大小
+	Edit the gradient's stops in the Gradient panel.	在“渐变”面板中编辑渐变的色标。
+	Editorial	编辑
+	Effects	效果
+	Effects for:	效果：
+	Effects: Drop Shadow	效果：投影
+	Effects…	效果…
+	Ellipse	椭圆
+	Em Box Bottom	全角框底部
+	Em Box Bottom/Left	全角字框下/左
+	Em Box Center	全角字框居中
+	Em Box Center (Down)	全角字框居中（下）
+	Em Box Height	全角字框高度
+	Em Box Top	全角框顶部
+	Em Box Top/Right	全角字框上/右
+	Email	电子邮件
+	Email:	电子邮件：
+	Embed	嵌入
+	Embed Link	嵌入链接
+	Embedded	已嵌入
+	Enable Autocorrect	启用自动更正
+	Enable Dynamic Spelling (underline misspelled words)	启用动态拼写检查（在拼写错误下加线）
+	End Opacity:	结束不透明度：
+	End:	结束：
+	Endnotes	尾注
+	English: Canadian	英语：加拿大
+	English: UK	英语：英国
+	English: USA	英语：美国
+	Enter a style name.	请输入样式名称。
+	Entire Pasteboard	完整粘贴板
+	Entire Publication	整个出版物
+	Equal Aki	均等间距
+	Erase	擦除
+	Esperanto	世界语
+	Essentials	基本功能
+	Essentials Classic	基本功能（经典）
+	Exactly	固定
+	Exclude Overlap	排除重叠
+	Expand	展开
+	Expand Panels	展开面板
+	Export	导出
+	Export Book to PDF…	将书籍导出为 PDF…
+	Export EPUB (Fixed Layout	导出 EPUB (固定版面
+	Export EPUB (Fixed Layout)…	导出 EPUB (固定版面)…
+	Export EPUB (Reflowable	导出 EPUB (可回流
+	Export EPUB (Reflowable)…	导出 EPUB (可回流)…
+	Export EPUB…	导出 EPUB…
+	Export HTML…	导出 HTML…
+	Export IDML…	导出 IDML…
+	Export PDF	导出PDF
+	Export PDF (Interactive)…	导出 PDF (交互式)…
+	Export PDF…	导出PDF…
+	Export Page as PNG…	将页面导出为 PNG…
+	Export Selection as Snippet	将所选内容导出为片段
+	Export Tagging	导出标记
+	Export Text…	导出文本…
+	Export XML…	导出XML…
+	Extend Text Selection	扩展文本选区
+	Extra Large	特大
+	Extra Small	特小
+	Extras	附加
+	Eyedropper: drag it onto the page	吸管：将其拖到页面上
+	Facing Pages	对页
+	Fade	淡入淡出
+	Fancy	花式
+	Farsi	波斯语
+	Fast	快速
+	Fast Display	快速显示
+	Favorites	收藏
+	Fax:	传真：
+	Feather Width:	羽化宽度：
+	Feather Widths	羽化宽度
+	Fewer Hyphens	更少的连字符
+	Fewer Options	较少选项
+	Figure Style:	数字样式：
+	File	文件
+	File Handling	文件处理
+	File Info	文件信息
+	File Info…	文件信息…
+	Fill	填色
+	Fill (X)	填色 (X)
+	Fill Frame Proportionally	按比例填充框架
+	Fill proportionally	按比例填充
+	Fill with Placeholder Text	用占位符文本填充
+	Filters:	过滤器：
+	Find	查找
+	Find All	查找全部
+	Find Format Settings	查找格式设置
+	Find Format:	查找格式：
+	Find Next	查找下一个
+	Find Object	查找对象
+	Find by Script Label	按脚本标签查找
+	Find what:	查找内容：
+	Find/Change	查找/更改
+	Find/Change…	查找/更改…
+	Find/Replace Font	查找/替换字体
+	Find/Replace Font…	查找/替换字体…
+	Finnish	芬兰语
+	First	首行
+	First Baseline	首行基线
+	First Line Indent:	首行缩进：
+	First Line Left Indent	首行左缩进
+	First Object Above	上方第一个对象
+	First Page	第一页
+	First Spread	第一个跨页
+	Fisheye	蛇目
+	Fit Content Proportionally	按比例适合内容
+	Fit Content to Frame	内容适合框架
+	Fit Frame to Content	使框架适合内容
+	Fit Guides to:	参考线适合：
+	Fit Page in Window	使页面适合窗口
+	Fit Selection in Window	窗口大小适应所选内容
+	Fit Spread in Window	使跨页适合窗口
+	Fit Text	适合文本
+	Fit content to frame	内容适合框架
+	Fit frame height to text	适合框架高度到文本
+	Fit proportionally	按比例适合
+	Fit to Width	适合宽度
+	Fitting	适合
+	Fitting:	适合：
+	Fixed	固定
+	Fixed Number	固定数字
+	Fixed Width	固定宽度
+	Flattener Preview	拼合器预览
+	Flattener preset	拼合器预设
+	Flex End	弹性终点
+	Flex Layout	弹性布局
+	Flex Layout Options	弹性布局选项
+	Flex Start	弹性起点
+	Flip	翻转
+	Flip Horizontal	水平翻转
+	Flip Vertical	垂直翻转
+	Float Panel	浮动面板
+	Float Tab Group	浮动选项卡组
+	Float panel	浮动面板
+	Font	字体
+	Font Family:	字体系列：
+	Font Size	字体大小
+	Font Size:	字体大小：
+	Font Style:	字体样式：
+	Fonts	字体
+	Fonts in Document	文档中的字体
+	Fonts in Document: {count}    Missing: {missing}	文档中的字体：{count}    缺失：{missing}
+	Footer Rows	表尾行
+	Footnote Formatting	脚注格式
+	Footnote Options	脚注选项
+	Footnote Reference	脚注引用
+	Footnote Reference Number in Text	正文中的脚注引用编号
+	Footnote Text	脚注文本
+	Footnotes	脚注
+	Force	强制
+	Form Field	表单字段
+	Form Fields	表单域
+	Format:	格式：
+	Formatting affects container (J)	格式应用于容器 (J)
+	Formatting affects text (J)	格式应用于文字 (J)
+	Fractions	分数
+	Frame	框架
+	Frame Edges	框架边缘
+	Frame Fitting	框架适合
+	Frame Fitting Options	框架适合选项
+	Frame Fitting Options…	框架适合选项…
+	French	法语
+	French: Canadian	法语：加拿大
+	Full Justify	两端对齐
+	GREP Style	GREP 样式
+	GREP Styles	GREP 样式
+	GREP Styles…	GREP 样式…
+	Gap Color:	间隙颜色：
+	Gap Tint:	间隙色调：
+	General	常规
+	Generate Index…	生成索引…
+	Generate QR Code	生成二维码
+	Generate QR Code…	生成二维码…
+	Generate Static Caption	生成静态题注
+	German: 2006 Reform	德语：2006 年拼写改革
+	German: Swiss 2006 Reform	德语：瑞士 2006 年拼写改革
+	Get Story	获取文章
+	Get Table	获取表格
+	Get help, share your layouts and shape what we build next.	获取帮助，分享您的布局，共同塑造我们的未来。
+	Global Light…	全局光…
+	Glyph Scaling:	字形缩放比例：
+	Glyphs	字形
+	Glyphs…	字形…
+	Go Back	后退
+	Go Forward	前进
+	Go To	转到
+	Go To First Page	转到第一页
+	Go To Last Page	转到最后一页
+	Go To Link	转到链接
+	Go To Next Page	转到下一页
+	Go To Page	转到页面
+	Go To Previous Page	转到上一页
+	Go To Source	转到源
+	Go To URL	转到网址
+	Go to Footnote Reference	转到脚注引用
+	Go to Page	转到页面
+	Go to Page…	转到页面…
+	Go to Row	转到行
+	Go to Row…	转到行…
+	Gold	金色
+	Gradient	渐变
+	Gradient Feather	渐变羽化
+	Gradient Stops	渐变色标
+	Graphic…	图形…
+	Gray	灰度
+	Greek	希腊语
+	Green	绿色
+	Grid Alignment:	网格对齐：
+	Grid Settings	网格设置
+	Gridify	网格化
+	Grids	网格
+	Grids & Guides	网格和参考线
+	Grids in Back	网格置于后方
+	Group	编组
+	Group Ruby	组注音
+	Group Tab Group with	将选项卡组编组到
+	Group Transparency	编组透明度
+	Group with	编组到
+	Group:	编组:
+	Guide-Based	基于参考线
+	Guide-based	基于参考线
+	Guides	参考线
+	Guides & Pasteboard	参考线和粘贴板
+	Gutter	栏间距
+	Gutter:	栏间距：
+	Gyoudori:	行取：
+	H&J Violations	断字与对齐违规
+	H:	高:
+	Hanging Type:	悬挂方式：
+	Hard Kinsoku	严格避头尾
+	Header Rows	表头行
+	Hebrew	希伯来语
+	Height	高度
+	Height Only	仅高度
+	Height and Width	高度和宽度
+	Height and width	高度和宽度
+	Height only	仅高度
+	Height:	高度：
+	Help	帮助
+	Hidden Characters	隐藏字符
+	Hide	隐藏
+	Hide Bar	隐藏栏
+	Hide Menu Item	隐藏菜单项
+	Hide Others	隐藏其他图层
+	Hide Rulers	隐藏标尺
+	Hide Styles	隐藏样式
+	Hide/Lock Others	隐藏/锁定其他
+	High Quality	高品质
+	High Quality Display	高品质显示
+	Highlight	高亮显示
+	Highlight:	高光：
+	Hindi	印地语
+	History	历史记录
+	Home	主页
+	Horizontal	水平
+	Horizontal Gridline Every:	水平网格线间隔：
+	Horizontal Margins:	水平边距：
+	Horizontal Offset	水平偏移
+	Horizontal Scale	水平缩放
+	Horizontal Scale:	水平缩放：
+	Horizontal Spacing	水平间距
+	Horizontal:	水平:
+	Hungarian	匈牙利语
+	Hyperlink Options…	超链接选项…
+	Hyperlink from the selected text or frames	从所选文本或框架建立超链接
+	Hyperlinks	超链接
+	Hyperlinks & Cross-References	超链接和交叉引用
+	Hyperlinks Cross-References	超链接交叉引用
+	Hyphen Limit:	连字符限制：
+	Hyphenate	连字符
+	Hyphenate Across Column	跨栏连字
+	Hyphenate Capitalized Words	连字大写的单词
+	Hyphenate Last Word	连字最后一个单词
+	Hyphenation	断字
+	Hyphenation Exceptions	断字例外
+	Hyphenation Settings	连字设置
+	Hyphenation Zone:	连字区：
+	Hyphenation…	连字…
+	Hyphens and Dashes	连字符和破折号
+	ICF Bottom	平均字面下
+	ICF Top	平均字面上
+	Ignore	忽略
+	Ignore Text Wrap	忽略文本绕排
+	Image	图像
+	Image import cancelled while a dialog is open	对话框打开时已取消图像导入
+	Import File	导入文件
+	Import Options	导入选项
+	Import Options: Styles	导入选项: 样式
+	Import XML…	导入XML…
+	In Next Column	于下一栏
+	In Next Frame	于下一框架
+	In justified Arabic text	在两端对齐的阿拉伯语文本中
+	Inches Decimal	十进制英寸
+	Include Bleed	包含出血
+	Include IDML	包括 IDML
+	Include Inside Edges	包含内边缘
+	Include PDF (Print)	包括 PDF（打印）
+	Include Prefix when Numbering Pages	编排页码时包含前缀
+	Include Roman Characters	包括罗马字符
+	Include Stroke Weight	包含描边粗细
+	Include document bleed	包含文档出血
+	Include when exporting	导出时包含
+	Increase Point Size	增大字号
+	Increment Every:	递增步长：
+	Indents and Spacing	缩进和间距
+	Index	索引
+	Index Page References	索引页引用
+	Info	信息
+	Ink Manager	油墨管理器
+	Inner Glow	内发光
+	Inner Shadow	内阴影
+	Insert	插入
+	Insert Anchored Object…	插入锚定对象…
+	Insert Break Character	插入分隔符
+	Insert Column	插入列
+	Insert Column Left	在左侧插入列
+	Insert Column Right	在右侧插入列
+	Insert Column Rule	插入栏间线
+	Insert Cross-Reference…	插入交叉引用…
+	Insert Endnote	插入尾注
+	Insert Footnote	插入脚注
+	Insert Kashidas:	插入延长线：
+	Insert Math Expression…	插入数学公式…
+	Insert Page	插入页面
+	Insert Page After	在后面插入页面
+	Insert Pages	插入页面
+	Insert Pages…	插入页面…
+	Insert Row	插入行
+	Insert Row Above	在上方插入行
+	Insert Row Below	在下方插入行
+	Insert Special Character	插入特殊字符
+	Insert Table…	插入表…
+	Insert Variable	插入变量
+	Insert White Space	插入空格
+	Insert field	插入字段
+	Insert:	插入：
+	Inset	内凹
+	Inset Spacing	内边距
+	Inset spacing	内边距
+	Inset:	内边距：
+	Inside	内侧
+	Inside Gutter:	内栏间距：
+	Inside:	内：
+	Inspect Document	检查文档
+	Installed	已安装
+	Instructions:	说明：
+	Intent:	意图：
+	Interactive	交互式
+	Interactive for PDF	PDF 交互
+	Interface	界面
+	Interface Color Theme	界面颜色主题
+	Interface Language	界面语言
+	Intersect	交集
+	Invalid value	无效值
+	Inverse Rounded	反向圆角
+	Inverse Rounded Rectangle	内凹圆角矩形
+	Invert	反相
+	Inward	向内
+	Isolate Blending	分离混合
+	Italian	意大利语
+	Italic	斜体
+	Japanese	日语
+	Japanese Composition Settings	日文排版设置
+	Join	连接
+	Join Path	连接路径
+	Join our Discord	加入我们的 Discord 社区
+	Join the ArtCraft Discord…	加入 ArtCraft Discord…
+	Join the ArtCraft community	加入 ArtCraft 社区
+	Join:	连接：
+	Jumbo	巨大
+	Jump Object	跳过对象
+	Jump to Next Column	跳至下一栏
+	Justification	两端对齐
+	Justification…	两端对齐…
+	Justify	两端对齐
+	Justify Left	左对齐齐行
+	Justify all lines	所有行两端对齐
+	Justify with last line aligned center	两端对齐，末行居中
+	Justify with last line aligned left	两端对齐，末行左对齐
+	Justify with last line aligned right	两端对齐，末行右对齐
+	Kanji	汉字数字
+	Keep In Frame	保持在框架内
+	Keep Lines Together	保持各行同页
+	Keep Options	保持选项
+	Keep Options…	保持选项…
+	Keep Violations	保持选项违规
+	Keep with Next:	与下一段保持：
+	Kenten	圈点
+	Kenten Color	圈点颜色
+	Kenten Settings	圈点设置
+	Kenten Type:	圈点类型：
+	Kerning:	字偶间距：
+	Keyboard Increments	键盘增量
+	Keyboard Shortcuts	键盘快捷键
+	Keyboard Shortcuts…	键盘快捷键…
+	Kind:	类型：
+	Kinsoku Set:	避头尾集：
+	Kinsoku Type:	避头尾调整方式：
+	Knockout Group	挖空组
+	Korean	韩语
+	Korean Kinsoku	韩文避头尾
+	Korean Line Breaks:	韩文换行：
+	Lab	Lab
+	Lab Color Space View	Lab 色彩空间视图
+	Landscape	横向
+	Language	语言
+	Language:	语言：
+	Large	大
+	Large Sample Text Size	大号示例文本
+	Last	末行
+	Last Line Right Indent	末行右缩进
+	Last Object Below	下方最后一个对象
+	Last Page	最后一页
+	Last Spread	最后一个跨页
+	Layer Options	图层选项
+	Layer Options for "{name}"…	“{name}”的图层选项…
+	Layer Options…	图层选项…
+	Layers	图层
+	Layout	版面
+	Leader:	前导符:
+	Leading	行距
+	Leading Model:	行距基准位置：
+	Leading:	行距：
+	Left	左
+	Left Indent	左缩进
+	Left Indent:	左缩进：
+	Left to Right	从左向右
+	Left-aligned tab	左对齐制表符
+	Left-to-Right Paragraph Direction	从左到右段落
+	Left/Right Position:	左右位置：
+	Left/Top	左/上
+	Left:	左：
+	Letter Spacing:	字母间距：
+	Level:	级别：
+	Library	库
+	Library Contents	库内容
+	Library Items	库项目
+	Ligatures	连字
+	Light Blue	浅蓝色
+	Limit	上限
+	Line	直线
+	Line Break Options	换行选项
+	Line Spacing:	行间距：
+	Line Stroke	线条描边
+	Linear	线性
+	Lines:	行数：
+	Link To:	链接到：
+	Link images	链接图像
+	Link status is unavailable.	链接状态不可用。
+	Linked Stories	链接的文章
+	Links	链接
+	Links and Images	链接和图像
+	Liquid Layout	自适应版面
+	Liquid Page Rule	自适应页面规则
+	Liquid Page Rule:	自适应页面规则：
+	Liquid guides	自适应参考线
+	List Box	列表框
+	List Documents	列出文档
+	List Styles	列表样式
+	List Tools	列出工具
+	List Type:	列表类型：
+	List:	列表：
+	Load All Text Styles…	加载所有文本样式…
+	Load Character Styles…	加载字符样式…
+	Load DTD…	载入 DTD…
+	Load Paragraph Styles…	加载段落样式…
+	Load Place Cursor	加载放置光标
+	Load Profile…	加载配置文件…
+	Load Styles	加载样式
+	Load Swatches…	加载色板…
+	Loading fonts…	正在加载字体…
+	Load…	加载…
+	Location:	位置：
+	Lock	锁定
+	Lock Column Guides	锁定栏参考线
+	Lock Guides	锁定参考线
+	Lock Layer	锁定图层
+	Lock Others	锁定其他图层
+	Lock Zero Point	锁定零点
+	Loop	循环播放
+	Magenta	洋红色
+	Magnification:	缩小率：
+	Make Compound	建立复合路径
+	Make Compound Path	建立复合路径
+	Make all settings the same	统一所有设置
+	Map Styles to Tags	将样式映射到标签
+	Margins	边距
+	Margins and Columns	边距和分栏
+	Margins and Columns…	边距和分栏…
+	Markers	标记
+	Marks and Bleeds	标记和出血
+	Math Expression SVG	数学公式 SVG
+	Maximize Frame	最大化区域
+	Maximum	最大
+	Maximum:	最大值：
+	Media	媒体
+	Media Options	媒体选项
+	Medium	中
+	Medium Sample Text Size	中号示例文本
+	Menu Customization	菜单自定
+	Menus…	菜单…
+	Merge Cells	合并单元格
+	Merge Consecutive Borders and Shading	合并连续的边框和底纹
+	Merge Layers	合并图层
+	Merge into Active Layer	合并到活动图层
+	Merge options	合并选项
+	Metrics	度量
+	Min:	最小：
+	Minimize	最小化
+	Minimum	最小
+	Minimum Scale:	最小比例：
+	Minimum Space Before First Footnote:	第一个脚注前最小间距：
+	Minus Back	减去后方对象
+	Missing	缺失
+	Missing Glyphs	缺失字形
+	Misspelled word → Correction (one per line):	拼写错误的单词 → 更正（每行一个）：
+	Miter	斜接
+	Miter Limit:	斜接限制：
+	Mobile	移动设备
+	Mode:	模式：
+	Modified	已修改
+	Mojikumi Set:	标点挤压集：
+	Monospaced	等宽
+	More ArtCraft apps	更多 ArtCraft 应用
+	More Options	更多选项
+	Move	移动
+	Move Anchors	移动锚点
+	Move Caret	移动插入点
+	Move Column	移动列
+	Move Gap	移动间隙
+	Move Guide	移动参考线
+	Move Layer	移动图层
+	Move Pages…	移动页面…
+	Move Panel to New Window	将面板移到新窗口
+	Move Row	移动行
+	Move Selection Here	将所选内容移至此处
+	Move panel column	移动面板列
+	Move panel window	移动面板窗口
+	Move tab group	移动选项卡组
+	Move to Color Group	移动到颜色组
+	Move to Group	移动到组
+	Move to Layer	移动到图层
+	Multiline	多行
+	Multiple Objects	多个对象
+	Multiple records	多条记录
+	N/A	不适用
+	Name	名称
+	Name with Color Value	以颜色值命名
+	Name:	名称：
+	Native	本地数字
+	Nested Line Styles	嵌套行样式
+	Nested Styles	嵌套样式
+	Never (continuous)	从不（连续编号）
+	New	新建
+	New Article	新建文章
+	New Article from Selection	从所选内容新建文章
+	New Book	新建书籍
+	New Bookmark	新建书签
+	New Bookmark for This Page	为此页面新建书签
+	New Book…	新建书籍…
+	New Cell Style…	新建单元格样式…
+	New Character Style	新建字符样式
+	New Character Style…	新建字符样式…
+	New Color Group	新建颜色组
+	New Color Group with Swatch	使用色板新建颜色组
+	New Color Swatch…	新建颜色色板…
+	New Condition…	新建条件…
+	New Cross-Reference	新建交叉引用
+	New Document	新建文档
+	New Document…	新建文档…
+	New GREP Style	新建 GREP 样式
+	New Guide	新建参考线
+	New Hyperlink Destination…	新建超链接目标…
+	New Hyperlink…	新建超链接…
+	New Layer…	新建图层…
+	New Library	新建库
+	New Library…	新建库…
+	New Line Style	新建线型
+	New Nested Style	新建嵌套样式
+	New Note	新建注释
+	New Note at Cursor	在光标处新建附注
+	New Object Style	新建对象样式
+	New Object Style…	新建对象样式…
+	New Page Reference…	新建页面引用…
+	New Paragraph Style	新建段落样式
+	New Paragraph Style…	新建段落样式…
+	New Parent…	新建主页…
+	New Section	新建章节
+	New Stroke Style…	新建描边样式…
+	New Swatch	新建色板
+	New Table Style…	新建表样式…
+	New Tag	新建标记
+	New Window	新建窗口
+	New Workspace	新建工作区
+	New Workspace…	新建工作区…
+	New condition name	新条件名称
+	New group…	新建组…
+	New tag	新建标签
+	Next	下一条
+	Next Cell	下一个单元格
+	Next Document	下一个文档
+	Next Note	下一个注释
+	Next Object Above	上方下一个对象
+	Next Object Below	下方下一个对象
+	Next Object in Group	组中的下一个对象
+	Next Page	下一页
+	Next Spread	下一个跨页
+	Next Style:	下一样式：
+	No Adjustment	不调整
+	No Break	不换行
+	No Diagonal Lines	无对角线
+	No Selection	未选择
+	No Text Wrap	无文本绕排
+	No articles: exports follow page order.	没有文章：导出遵循页面顺序。
+	No book open.	没有打开的书籍。
+	No bookmarks. They become the PDF outline.	没有书签。它们将成为 PDF 大纲。
+	No changes.	没有更改。
+	No conditions. Create one, then select text and click it to apply.	没有条件。创建一个条件，然后选择文本并单击以应用。
+	No conflicts	没有冲突
+	No data source	没有数据源
+	No document open	未打开任何文档
+	No document.	没有文档。
+	No errors	无错误
+	No fonts match	没有匹配的字体
+	No hyperlinks. Select text or a frame, type a URL and click New.	没有超链接。选择文本或框架，键入 URL，然后单击新建。
+	No library open.	没有打开的库。
+	No matching commands	没有匹配的命令
+	No notes in this document.	本文档中没有注释。
+	No placed graphics.	没有置入的图形。
+	No scripts. Add one below.	没有脚本。在下方添加一个。
+	No spot inks	无专色
+	No text anchors in this document.	本文档中没有文本锚点。
+	No text selected	未选择文本
+	None	无
+	Nonprinting	非打印
+	Normal	正常
+	Normal (W)	正常 (W)
+	Norwegian: Bokmål	挪威语：书面语
+	Not a button	非按钮
+	Not a form field	非表单域
+	Note text	附注文本
+	Notes	注释
+	Number of Columns	列数
+	Number of Pages:	页数：
+	Number of Recent Items to Display:	最近项目显示数量：
+	Number of Sides:	边数：
+	Number of columns	栏数
+	Number:	编号：
+	Numbered List	编号列表
+	Numbering	编号
+	Numbering & Section Options…	页码和章节选项…
+	Numbering and Formatting	编号和格式
+	Numbers	编号
+	OBJECT	对象
+	OK changes all: text and paragraph/character styles.	确定将更改所有：文本和段落/字符样式。
+	OVERSET	溢流
+	Object	对象
+	Object & Layout	对象和版面
+	Object Constraints:	对象约束：
+	Object Export Options	对象导出选项
+	Object Export Options…	对象导出选项…
+	Object Layer Options	对象图层选项
+	Object Layer Options…	对象图层选项…
+	Object Layers	对象图层
+	Object Liquid Settings	对象自适应设置
+	Object States	对象状态
+	Object Style Options	对象样式选项
+	Object Style Options…	对象样式选项…
+	Object is pinned relative to the page edge. Click to release.	对象已相对于页面边缘固定。单击可释放。
+	Object-Based	基于对象
+	Object-based	基于对象
+	Object:	对象:
+	Off	关闭
+	Offset	偏移
+	Offset from Parent	与基础文字的偏移
+	Offset:	偏移：
+	Offsets	偏移量
+	On Next Even Page	于下一偶数页
+	On Next Odd Page	于下一奇数页
+	On Next Page	于下一页
+	On Release	释放时
+	On Screen:	屏幕显示：
+	One record	一条记录
+	Only Align First Line to Grid	仅首行对齐网格
+	Opacity	不透明度
+	Opacity:	不透明度：
+	Open	打开
+	Open Book	打开书籍
+	Open Bytes	打开字节
+	Open IDML	打开 IDML
+	Open Library	打开库
+	Open Path	开放路径
+	Open Recent	打开最近的文件
+	Open Recent File	打开最近的文件
+	Open source. No telemetry.	开源。无遥测。
+	OpenType	OpenType
+	OpenType All Small Caps	OpenType 全部小型大写字母
+	OpenType Denominator	OpenType 分母
+	OpenType Features	OpenType 功能
+	OpenType Numerator	OpenType 分子
+	OpenType Subscript	OpenType 下标
+	OpenType Superscript	OpenType 上标
+	OpenType font	OpenType 字体
+	Open…	打开…
+	Optical	视觉
+	Optical Margin Alignment	视觉边距对齐
+	Options	选项
+	Options for Black on RGB and Grayscale Devices	RGB 和灰度设备上的黑色选项
+	Orange	橙色
+	Ordinal	序数
+	Orientation:	方向：
+	Origin:	原点:
+	Orthogonal Line	正交线
+	Other	其他
+	Outer Glow	外发光
+	Output	输出
+	Output All Blacks Accurately	准确输出所有黑色
+	Output All Blacks as Rich Black	所有黑色输出为浓黑
+	Outside	外侧
+	Outside Gutter:	外栏间距：
+	Outside:	外：
+	Overprint	叠印
+	Overprint Fill	叠印填色
+	Overprint Gap	叠印间隙
+	Overprint Preview	叠印预览
+	Overprint Stroke	叠印描边
+	Overprint [Black] Swatch at 100%	100% 黑色色板叠印
+	Override All Parent Page Items	覆盖所有主页项目
+	PDF Preset:	PDF 预设：
+	PDF/A-2b	PDF/A-2b
+	PDF/X-1a:2003	PDF/X-1a:2003
+	PDF/X-4	PDF/X-4
+	Packaged {count} files into {dir}	已将 {count} 个文件打包到 {dir}
+	Package…	打包…
+	Page	页面
+	Page (1–{count}):	页码 (1–{count})：
+	Page Information	页面信息
+	Page Numbering	页码编排
+	Page Range	页面范围
+	Page Range:	页面范围：
+	Page Size	页面大小
+	Page Size:	页面大小：
+	Page Transition	页面过渡
+	Page Transitions	页面过渡
+	Page layout for print and screen — fast, open and scriptable.	用于打印和屏幕的页面布局——快速、开放且可编写脚本。
+	Page margin	页边距
+	Page · PPI	页面 · PPI
+	Page:	页面：
+	Pages	页面
+	Pages Fixed	页面固定
+	Pages on Top	页面在上
+	Pages:	页面：
+	Panel Layout	面板版面
+	Panel Locations	面板位置
+	Panel Options	面板选项
+	Panel Options…	面板选项…
+	Panels	面板
+	Paragraph	段落
+	Paragraph Border	段落边框
+	Paragraph Borders and Shading	段落边框和底纹
+	Paragraph Borders and Shading…	段落边框和底纹…
+	Paragraph Composer	段落排版器
+	Paragraph Direction:	段落方向：
+	Paragraph Formatting	段落格式
+	Paragraph Formatting Controls	段落格式控制
+	Paragraph Layout:	段落版面：
+	Paragraph Rules	段落线
+	Paragraph Rules…	段落线…
+	Paragraph Shading	段落底纹
+	Paragraph Spacing Limit:	段落间距限制：
+	Paragraph Style Options	段落样式选项
+	Paragraph Style Options…	段落样式选项…
+	Paragraph Style:	段落样式：
+	Paragraph Styles	段落样式
+	Paragraph Styles panel	段落样式面板
+	Paragraph alignment	段落对齐
+	Parent Character Spacing:	基础文字间距调整：
+	Parent Pages	父页面
+	Parent's Font	基础文字的字体
+	Parent:	主页：
+	Parents	父页面
+	Parents Fixed	父页面固定
+	Parents on Top	父页面在上
+	Part of the ArtCraft suite of open creative tools.	ArtCraft 开源创意工具套件的一部分。
+	Pass csv, rows, or bytes from the control channel.	请通过控制通道传入 csv、rows 或 bytes。
+	Paste	粘贴
+	Paste Into	贴入内部
+	Paste Vector Art	粘贴矢量图稿
+	Paste in Place	原位粘贴
+	Paste without Formatting	粘贴时不包含格式
+	Pasteboard Options	粘贴板选项
+	Path	路径
+	Pathfinder	路径查找器
+	Pathfinder:	路径查找器：
+	Paths	路径
+	Paths:	路径：
+	Per-Character Ruby	单字注音
+	Perceptual	可感知
+	Phone:	电话：
+	Pick a file in the folder holding the moved graphics	在包含移动图形的文件夹中选择一个文件
+	Pin bottom	固定底部
+	Pin left	固定左侧
+	Pin right	固定右侧
+	Pin top	固定顶部
+	Pin:	固定：
+	Place	置入
+	Place Caret	放置光标
+	Place Contact Sheet	置入联系表
+	Place Contact Sheet…	置入联系表…
+	Place Item	置入项目
+	Place Loaded Graphic	置入已加载的图形
+	Place PDF	置入PDF
+	Place Snippet	置入片段
+	Place and Link	置入并链接
+	Place cancelled while a dialog is open	对话框打开时已取消置入
+	Place loaded images on new pages, in file order.	按文件顺序将载入的图像置入新页面。
+	Place the insertion point in a table, or create one.	将插入点置于表格中，或创建一个表格。
+	Place with Import Options…	连同导入选项置入…
+	Place…	置入…
+	Plain	普通
+	Plain Text	纯文本
+	Play on Page Load	页面载入时播放
+	Plays in EPUB export; print and PDF show the poster.	在 EPUB 导出中播放；打印和 PDF 显示海报。
+	Polish	波兰语
+	Polygon	多边形
+	Polygon Settings	多边形设置
+	Polygon Settings…	多边形设置…
+	Portrait	纵向
+	Portuguese	葡萄牙语
+	Portuguese: Brazilian	葡萄牙语：巴西
+	Position	位置
+	Position panel above text frame	将面板置于文本框上方
+	Position:	位置：
+	Poster	海报
+	Precise	精确
+	Preferences	首选项
+	Preferences…	首选项…
+	Prefix:	前缀：
+	Preflight Document	预检文档
+	Presentation	演示文稿
+	Preset	预设
+	Preset Details	预设详细信息
+	Preset Name	预设名称
+	Preset:	预设：
+	Preview	预览
+	Preview (W)	预览 (W)
+	Previous	上一条
+	Previous Cell	上一个单元格
+	Previous Document	上一个文档
+	Previous Note	上一个注释
+	Previous Object in Group	组中的上一个对象
+	Previous Page	上一页
+	Previous Spread	上一个跨页
+	Primary Text Frame	主文本框架
+	Print	打印
+	Print Booklet…	打印小册子…
+	Print Layer	打印图层
+	Printer's Marks	打印标记
+	Printer:	打印机：
+	Printers	打印机
+	Printing / Exporting:	打印/导出：
+	Printing Instructions	打印说明
+	Printing and Proofing	打印和校样
+	Print…	打印…
+	Prioritize Adjustment Amount	优先调整量
+	Process	印刷色
+	Process Black	印刷黑色
+	Process Cyan	印刷青色
+	Process Magenta	印刷洋红色
+	Process Yellow	印刷黄色
+	Projecting	突出
+	Proof Colors	校样颜色
+	Proof Setup	校样设置
+	Properties	属性
+	Properties Panel	属性面板
+	Proportional	按比例
+	Proportional Lining	比例齐线数字
+	Proportional Oldstyle	比例旧式数字
+	Push	推入
+	Push In First	先推入
+	Push Out First	先推出
+	Push Out Only	仅推出
+	Quick Actions	快速操作
+	Quick Apply…	快速应用…
+	Quit DesignCraft	退出 DesignCraft
+	Quotation Marks	引号
+	RGB	RGB
+	RGB Color Space View	RGB 色彩空间视图
+	Radial	径向
+	Radio Button	单选按钮
+	Range	范围
+	Re-center	重新居中
+	Recent	最近
+	Recent files	最近的文件
+	Recently Used	最近使用
+	Record	记录
+	Records per page	每页记录数
+	Recover Documents	恢复文档
+	Recovery Data	恢复数据
+	Rectangle	矩形
+	Red	红色
+	Redefine Document Style	重新定义文档样式
+	Redefine Style	重新定义样式
+	Redo	重做
+	Reject	拒绝
+	Reject All	全部拒绝
+	Reject All Changes	拒绝所有更改
+	Reject Change	拒绝更改
+	Relative Colorimetric	相对比色
+	Relative To:	相对于：
+	Release	释放
+	Release Compound Path	释放复合路径
+	Release State to Objects	将状态释放为对象
+	Release to Objects	释放为对象
+	Relink to Folder…	重新链接到文件夹…
+	Relink…	重新链接…
+	Remove	移除
+	Remove All Local Overrides	移除所有本地覆盖
+	Remove Conditions from Selection	从选择中移除条件
+	Remove Document	移除文档
+	Remove Flex Layout	移除弹性布局
+	Remove Hyphenation Exception	移除断字例外
+	Remove Styles and Formatting from Text and Tables	从文本和表格中删除样式和格式
+	Remove from Article	从文章中移除
+	Rename	重命名
+	Rename Bookmark	重命名书签
+	Render	渲染
+	Rensuuji	连数字处理
+	Reorder in Flex Layout	在弹性布局中重新排序
+	Repeat	重复
+	Repeat Header Rows	重复表头行
+	Repeat Tab	重复制表符
+	Replace With	替换为
+	Report an Issue…	报告问题…
+	Required	必填
+	Reset	重置
+	Reset All to Defaults	全部恢复为默认值
+	Reset Indents	重置缩进
+	Reset Shortcuts	重置快捷键
+	Reset To Base	重置为基准
+	Reset Workspace	重置工作区
+	Resize	调整大小
+	Resize Page	调整页面大小
+	Resize height	调整高度
+	Resize panel window	调整面板窗口大小
+	Resize panels	调整面板大小
+	Resize width	调整宽度
+	Resize with Page:	随页面调整大小：
+	Resize:	调整大小：
+	Restart Numbering	重新开始编号
+	Restart Numbering Every:	重新编号起点：
+	Restart Numbers at This Level After:	在此级别后重新编号：
+	Restart/Continue Numbering	重新开始/继续编号
+	Restore Frame Size	恢复区域大小
+	Reverse	反转
+	Reverse Column	反向列
+	Reverse Path	反转路径
+	Reverse Row	反向行
+	Reverse the gradient	反转渐变
+	Revert	恢复到上次保存
+	Right	右
+	Right Indent	右缩进
+	Right Indent:	右缩进：
+	Right to Left	从右向左
+	Right-aligned tab	右对齐制表符
+	Right-click: stroke, groups	右键单击：描边、组
+	Right-to-Left Paragraph Direction	从右到左段落
+	Right/Bottom	右/下
+	Right:	右：
+	Roman Baseline	罗马字基线
+	Roman Word Break	西文单词断开
+	Rotate	旋转
+	Rotate 180°	旋转 180°
+	Rotate 90° Clockwise	顺时针旋转90°
+	Rotate 90° Counterclockwise	逆时针旋转 90°
+	Rotate Roman Characters in Vertical Text	直排中旋转罗马字符
+	Rotate Spread	旋转跨页
+	Rotation Angle	旋转角度
+	Round	圆形
+	Rounded	圆角
+	Rounded Rectangle	圆角矩形
+	Row	行
+	Row Height	行高
+	Row Separator	行分隔符
+	Row spacing	行间距
+	Row ↑	上方插入行
+	Row ↓	下方插入行
+	Rows	行数
+	Rows first	先行后列
+	Rows:	行:
+	Ruby	旁注
+	Ruby Color	注音颜色
+	Ruby Font and Size	注音字体和大小
+	Ruby Overhang:	注音悬挂：
+	Ruby Placement and Spacing	注音位置和间距
+	Ruby Type:	注音类型：
+	Ruby:	旁注：
+	Ruby…	旁注…
+	Rule Above	上方横线
+	Rule Below	下方横线
+	Rule On	启用横线
+	Ruler Guide	标尺参考线
+	Ruler Units	标尺单位
+	Rulers	标尺
+	Rulers & Grids	标尺和网格
+	Run	运行
+	Run Script	运行脚本
+	Russian	俄语
+	Same as Previous Document in the Book	与书籍中的上一文档相同
+	Sample	示例
+	Sample Color (Eyedropper)	取样颜色 (吸管)
+	Sample Document	示例文档
+	Sans Serif	无衬线
+	Satin	光泽
+	Saturation	饱和度
+	Save	保存
+	Save As…	另存为…
+	Save Document Preset	存储文档预设
+	Save Document Preset As:	存储文档预设为：
+	Save Preset	存储预设
+	Save Recovery Data	保存恢复数据
+	Save Swatches for Exchange…	保存交换用色板…
+	Save a Copy…	保存副本…
+	Save recovery data every:	保存恢复数据间隔：
+	Saved	已保存
+	Saved Presets	已保存的预设
+	Saves which bars show and where the panels are.	保存显示哪些栏以及面板所在的位置。
+	Scale	缩放
+	Scale X Percentage	水平缩放百分比
+	Scale Y Percentage	垂直缩放百分比
+	Scale for Descenders	为下伸部分缩放
+	Scope:	范围：
+	Screen Mode	屏幕模式
+	Screen and Email	屏幕和电子邮件
+	Script	手写体
+	Script Label	脚本标签
+	Search	搜索
+	Search commands	搜索命令
+	Search fonts	搜索字体
+	Search styles and commands…	搜索样式和命令…
+	Search:	搜索：
+	Search: character or U+code	搜索字符或 U+ 编码
+	Section	章节
+	Section Marker:	章节标志符：
+	Section Prefix:	章节前缀：
+	Select	选择
+	Select All	全选
+	Select All Guides	选择所有参考线
+	Select All on Layer	全选当前图层
+	Select Cells	选择单元格
+	Select Column	选择列
+	Select Data Source…	选择数据源…
+	Select Frame	选择框架
+	Select Row	选择行
+	Select Table	选择表格
+	Select Text	选择文本
+	Select Tool	选择工具
+	Select Word	选择单词
+	Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).	选择已置入的视频或声音 (文件 › 置入 .mp4, .mov, .mp3, .wav …)。
+	Select an object or text to color its fill or stroke.	选择一个对象或文本以设置其填色或描边颜色。
+	Select an object to give its fill a gradient.	选择一个对象以为其填色应用渐变。
+	Select an object to make it a button.	选择一个对象使其成为按钮。
+	Select an object.	选择一个对象。
+	Select text or a text frame.	选择文本或文本框架。
+	Select text to apply a condition	选择文本以应用条件
+	Select two or more objects (or a group) to make a multi-state object.	选择两个或多个对象 (或一个组) 以制作多状态对象。
+	Select; drag to move the selection to another layer	选择；拖动可将所选内容移至其他图层
+	Selected Text	所选文本
+	Selection	选区
+	Selection Attributes	选择属性
+	Send Backward	向后移动
+	Send to Back	置于底层
+	Separated by commas	用逗号分隔
+	Separations Preview	分色预览
+	Separator:	分隔符：
+	Serialize	序列化
+	Serif	衬线
+	Sesame Dot	芝麻点
+	Set	样式集
+	Set Active Layer	设置活动图层
+	Set Anchor	设置锚点
+	Set Cross-Reference Format	设置交叉引用格式
+	Set Footnote Text	设置脚注文本
+	Set Shortcut	设置快捷键
+	Set Story Text	设置文章文本
+	Set Visibility / Lock	设置可见性/锁定
+	Set over the selected text; empty removes it.	在所选文本上方添加注音；留空可移除。
+	Settings for:	设置：
+	Settings…	设置…
+	Shading	底纹
+	Shadow:	阴影：
+	Shape:	形状：
+	Share	分享
+	Sharp	锐利
+	Shatai	斜体
+	Shear	切变
+	Shear X Angle	水平倾斜角度
+	Show	显示
+	Show / hide text with this condition	使用此条件显示/隐藏文本
+	Show All Layers	显示所有图层
+	Show All Menu Items	显示所有菜单项
+	Show All on Spread	在跨页上全部显示
+	Show Baseline Grid	显示基线网格
+	Show CJK Features	显示中日韩功能
+	Show Controls	显示控件
+	Show Document Grid	显示文档网格
+	Show Favorites Only	仅显示收藏夹
+	Show Flex Controls	显示弹性控件
+	Show Font Names in English	以英文显示字体名称
+	Show Guides	显示参考线
+	Show Hidden Characters	显示隐藏字符
+	Show Layer	显示图层
+	Show Note Anchors in Layout View	在版面视图显示附注锚点
+	Show Panel	显示面板
+	Show Parent Page Overlay	显示父页面叠加
+	Show Prefix/Suffix in:	显示前缀/后缀位置：
+	Show Problems Only	仅显示问题
+	Show Recently Added	显示最近添加的字体
+	Show Right-to-Left Features	显示从右到左功能
+	Show Rulers	显示标尺
+	Show Similar Fonts	显示相似字体
+	Show State	显示状态
+	Show Styles	显示样式
+	Show Tag Markers	显示标签标志符
+	Show Thumbnails	显示缩览图
+	Show Vertically	垂直显示
+	Show in the text	在文本中显示
+	Show/Hide Baseline Grid	显示/隐藏基线网格
+	Show/Hide Depth Ruler	显示/隐藏深度标尺
+	Show/Hide Document Grid	显示/隐藏文档网格
+	Show/Hide Frame Edges	显示/隐藏框架边缘
+	Show/Hide Guides	显示/隐藏参考线
+	Show/Hide Hidden Characters	显示/隐藏隐藏字符
+	Show/Hide Link Badge	显示/隐藏链接标记
+	Show/Hide Panels	显示/隐藏面板
+	Show/Hide Panels Except Tools	显示/隐藏面板(工具除外)
+	Show/Hide Paragraph Break Marks	显示/隐藏段落结束标记
+	Show/Hide Rulers	显示/隐藏标尺
+	Show/Hide Style Name Column	显示/隐藏样式名称栏
+	Show/Hide Tagged Frames	显示/隐藏标记的框架
+	Show/Hide Text Threads	显示/隐藏文本串接
+	Shrink Ruby Width Automatically	自动压缩注音宽度
+	Signature	签名
+	Signature Field	签名域
+	Similar to {family}	与 {family} 相似
+	Simple	简单
+	Simple - Wide	简单－宽
+	Simplified Chinese Kinsoku	简体中文避头尾
+	Single Column	单栏
+	Single Word Justification:	单字齐行：
+	Single record	单条记录
+	Single-line	单行
+	Single-line Composer	单行排版器
+	Size	大小
+	Size:	大小：
+	Skew (False Italic)	倾斜（伪斜体）
+	Skew:	倾斜：
+	Slab Serif	粗衬线
+	Slashed Zero	斜线零
+	Slug	辅助信息区
+	Slug:	辅助信息区：
+	Small	小
+	Small Black Circle	小实心圆
+	Small Caps	小型大写字母
+	Small Sample Text Size	小号示例文本
+	Small White Circle	小空心圆
+	Smart Dimensions	智能尺寸
+	Smart Guides	智能参考线
+	Smart Spacing	智能间距
+	Smart Text Reflow	智能文本重排
+	Smooth	平滑
+	Snap to Document Grid	靠齐文档网格
+	Snap to Guides	靠齐参考线
+	Snap to Zone	靠齐区域
+	Soft Kinsoku	宽松避头尾
+	Softer	柔和
+	Solid	实线
+	Sort	排序
+	Sort Entries in Alphabetical Order	按字母顺序排列条目
+	Source	来源
+	Source:	源：
+	Space After	段后间距
+	Space After Span:	跨栏后间距：
+	Space After Split:	拆分后间距：
+	Space After:	段后间距：
+	Space Around	周围间距
+	Space Before	段前间距
+	Space Before Span:	跨栏前间距：
+	Space Before Split:	拆分前间距：
+	Space Before:	段前间距：
+	Space Between	两端对齐
+	Space Between Footnotes:	脚注间距：
+	Space Between Paragraphs Using Same Style	使用相同样式的段落间距
+	Space Evenly	均匀分布
+	Spacing	间距
+	Spacing Options	间距选项
+	Span Columns	跨栏
+	Span Columns…	跨栏…
+	Span Footnotes Across Columns	跨栏分布脚注
+	Spanish	西班牙语
+	Specify attributes to change	指定要更改的属性
+	Specify attributes to find	指定要查找的属性
+	Speed	速度
+	Spelling	拼写
+	Spine	书脊
+	Split	分割
+	Split Cell Horizontally	水平拆分单元格
+	Split Cell Vertically	垂直拆分单元格
+	Split Column	拆分栏
+	Split Note	拆分注释
+	Split Path	拆分路径
+	Split Window	拆分窗口
+	Spot	专色
+	Spread	跨页
+	Spread:	扩展：
+	Spreads	跨页
+	Spreads of up to 10 pages	最多10页的跨页
+	Square	正方形
+	Square - Solid	实心正方形
+	Standard	标准
+	Standard:	标准：
+	Star Inset:	星形内边距：
+	Start #	起始页码
+	Start At	起始编号
+	Start Chapter Numbering at:	起始章节编号：
+	Start Opacity:	起始不透明度：
+	Start Page #:	起始页码：
+	Start Page Numbering at:	起始页码：
+	Start Paragraph:	段落开始：
+	Start Section	开始新章节
+	Start a new document	开始新文档
+	Start at:	起始编号：
+	Start/End:	起点/终点：
+	Start:	开始：
+	State Options	状态选项
+	Status	状态
+	Step and Repeat…	步进和重复…
+	Stop Color:	停止点颜色：
+	Story	文章
+	Story Direction	文章方向
+	Story Editor	文章编辑器
+	Story Editor Display	文章编辑器显示
+	Straight Hash	直斜线
+	Strikethrough	删除线
+	Strikethrough On	启用删除线
+	Strikethrough Options	删除线选项
+	Stripes	条纹
+	Stroke	描边
+	Stroke & Corner Options	描边和角选项
+	Stroke (X)	描边 (X)
+	Stroke Styles	描边样式
+	Stroke Type	描边类型
+	Strokes and Fills…	描边和填色…
+	Structure	结构
+	Style	样式
+	Style Mapping	样式映射
+	Style Name Conflicts	样式名称冲突
+	Style Name:	样式名称：
+	Style Options	样式选项
+	Style Settings:	样式设置：
+	Style Source	样式源
+	Style source	样式源
+	Style:	样式：
+	Styles	样式
+	Styles panel	样式面板
+	Stylistic Sets	样式集
+	Subdivisions:	细分：
+	Subscript	下标
+	Substituted	已替换
+	Substituted Fonts	替换字体
+	Subtract	减去
+	Suffix:	后缀：
+	Summary	摘要
+	Superscript	上标
+	Suppress Text Wrap When Layer is Hidden	图层隐藏时禁止文本绕排
+	Swap Fill and Stroke	交换填色和描边
+	Swap Fill and Stroke (Shift+X)	交换填色和描边 (Shift+X)
+	Swash	花体
+	Swatch Name:	色板名称:
+	Swatch Options	色板选项
+	Swatch Options…	色板选项…
+	Swatches	色板
+	Swedish	瑞典语
+	Symbol	符号
+	Symbols	符号
+	Symmetrical	对称
+	Synchronize	同步
+	Synchronize Book	同步书籍
+	System default	系统默认
+	Tab	制表符
+	Tab Character	制表符
+	Tab Position:	制表符位置：
+	Tab aligned on a character	按字符对齐制表符
+	Table	表
+	Table Dimensions	表格尺寸
+	Table Options	表选项
+	Table Panel	表格面板
+	Table Style	表样式
+	Table Style Options…	表样式选项…
+	Table of Contents Entries	目录条目
+	Table of Contents…	目录…
+	Tabs	制表符
+	Tabular Lining	等宽齐线数字
+	Tabular Oldstyle	等宽旧式数字
+	Tag Frame	标记框架
+	Tag Text	标记文本
+	Tag the selection	标记选择
+	Tag:	标签：
+	Tagged PDF	带标签的 PDF
+	Tags	标签
+	Tan	棕褐色
+	Tate-Chu-Yoko	纵中横
+	Tate-chu-yoko Digits:	纵中横位数：
+	Tate-chu-yoko Settings	纵中横设置
+	Teal	蓝绿色
+	Technique:	方法：
+	Text	文本
+	Text After:	后续文本：
+	Text Anchors	文本锚点
+	Text Color	文字颜色
+	Text Display Options	文本显示选项
+	Text Field	文本域
+	Text Frame	文本框架
+	Text Frame General Options	文本框架常规选项
+	Text Frame Options	文本框架选项
+	Text Frame Options…	文本框架选项…
+	Text Message	短信
+	Text Style	文字样式
+	Text Variables	文本变量
+	Text Wrap	文本绕排
+	The affected page contains objects. Delete the page anyway?	受影响的页面包含对象。仍要删除该页面吗？
+	The affected pages contain objects. Delete the pages anyway?	受影响的页面包含对象。仍要删除这些页面吗？
+	The fill isn't a gradient.	填色不是渐变。
+	The library is empty. Select objects and Add Selection.	库为空。选择对象并添加所选内容。
+	The object changes height as the page changes height. Click to lock the object height.	对象高度随页面高度变化。单击可锁定对象高度。
+	The object changes width as the page changes width. Click to lock the object width.	对象宽度随页面宽度变化。单击可锁定对象宽度。
+	The object's height is locked. Click to let the object change height as the page changes height.	对象高度已锁定。单击可让其随页面高度变化。
+	The object's width is locked. Click to let the object change width as the page changes width.	对象宽度已锁定。单击可让其随页面宽度变化。
+	The stroke isn't a gradient.	描边不是渐变。
+	The structure is valid.	结构有效。
+	Thick - Thick	粗线－粗线
+	Thick - Thin	粗线－细线
+	Thick - Thin - Thick	粗线－细线－粗线
+	Thin - Thick	细线－粗线
+	Thin - Thick - Thin	细线－粗线－细线
+	Thin - Thin	细线－细线
+	This PDF has no layers.	此 PDF 没有图层。
+	This swatch can't be edited.	此色板无法编辑。
+	Tint %	色调 %
+	Tint:	色调：
+	Titling Alternates	标题替代字形
+	To Text:	文本转为：
+	Toggle Fill and Stroke	切换填色和描边
+	Toggle Normal/Preview	切换正常/预览
+	Toggle Presentation	切换演示模式
+	Toggle Selection	切换选择
+	Toggle double column	切换双列布局
+	Tools Panel:	工具面板：
+	Tools: Double Column	工具: 双列
+	Top	顶部
+	Top Edge:	上边缘：
+	Top Inset	顶部内边距
+	Top Left Corner	左上角
+	Top Left:	左上：
+	Top Margin	上边距
+	Top Right Corner	右上角
+	Top Right:	右上：
+	Top of Page	页面顶部
+	Top:	上：
+	Track Changes	修订
+	Track Changes in All Stories	跟踪所有文章中的更改
+	Tracking	字距调整
+	Tracking:	字距调整：
+	Traditional Chinese Kinsoku	繁体中文避头尾
+	Transform	变换
+	Transform Again	再次变换
+	Transform Panel	变换面板
+	Transform Values	变换值
+	Transformations are Totals	变换为总计
+	Transitions play in interactive PDF (full-screen mode).	在交互式 PDF (全屏模式) 中播放过渡。
+	Transparency	透明度
+	Transparency Blend Space	透明度混合空间
+	Transparency Flattener	透明度拼合
+	Transparency Flattener Presets	透明度拼合器预设
+	Transparency…	透明度…
+	Triangle	三角形
+	Triangle - Wide	三角形－宽
+	Trim	裁切
+	TrueType font	TrueType 字体
+	Turkish	土耳其语
+	Type	文字
+	Type & Tables	文字和表格
+	Type Options	文字选项
+	Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	在每个允许的断字处用 ~ 键入一个单词 (例如 ex~am~ple)；如果没有 ~，该单词将永远不会断字。
+	Type on a Path	路径文字
+	Type on a Path Options…	路径文字选项…
+	Type:	类型：
+	Typical	典型
+	Typical Display	典型显示
+	Typography	文字排版
+	UI Scaling	UI 缩放
+	UI Size:	UI 大小：
+	UPPERCASE	大写
+	US Business Card	美国名片
+	Ukrainian	乌克兰语
+	Uncover	揭开
+	Underline	下划线
+	Underline On	启用下划线
+	Underline Options	下划线选项
+	Undo	还原
+	Ungroup	取消编组
+	Ungroup Color Group	取消颜色组
+	Units & Increments	单位和增量
+	Unlimited	无限制
+	Unlink	取消链接
+	Unlock	解锁
+	Unlock All Layers	解锁所有图层
+	Unlock All on Spread	解锁跨页上的所有内容
+	Unlock Zero Point	解锁零点
+	Unmerge	取消合并
+	Unmerge Cells	取消合并单元格
+	Untag Selection	移除所选内容的标签
+	Up/Down Position:	上下位置：
+	Update	更新
+	Update Index	更新索引
+	Update Link	更新链接
+	Update Numbering	更新编号
+	Update Table of Contents	更新目录
+	Use Black Point Compensation	使用黑场补偿
+	Use Document Style Definition	使用文档样式定义
+	Use Global Light	使用全局光
+	Use OpenType Pro Ruby Glyphs	使用 OpenType Pro 注音字形
+	Use Paragraph Gyoudori	使用段落行取
+	Use Typographer's Quotes	使用排版引号
+	User Dictionary	用户词典
+	User Dictionary (this document)	用户词典 (本文档)
+	User Dictionary Words	用户词典单词
+	User Dictionary…	用户词典…
+	Utilities	实用程序
+	Validate	验证
+	Variable Font	可变字体
+	Variable font	可变字体
+	Version	版本
+	Vertical	垂直
+	Vertical Gridline Every:	垂直网格线间隔：
+	Vertical Justification	垂直对齐
+	Vertical Margins:	垂直边距：
+	Vertical Scale	垂直缩放
+	Vertical Scale:	垂直缩放：
+	Vertical Spacing	垂直间距
+	Vertical justification	垂直对齐
+	Vertical:	垂直:
+	View	视图
+	View Options	视图选项
+	View Threshold:	视图阈值：
+	Violet	紫罗兰色
+	W:	宽:
+	Warichu	割注
+	Warichu Settings	割注设置
+	Warichu Size:	割注大小：
+	Warning	警告
+	Wavy	波浪线
+	Web	Web
+	Web Hyperlink	Web 超链接
+	Weight	粗细
+	Weight:	粗细：
+	Welcome to DesignCraft	欢迎使用 DesignCraft
+	When Scaling	缩放时
+	White Circle	空心圆
+	White Sesame Dot	空心芝麻点
+	White Triangle	空心三角
+	Whole word	全字匹配
+	Width	宽度
+	Width Only	仅宽度
+	Width only	仅宽度
+	Width:	宽度：
+	Window	窗口
+	Wipe	擦除
+	With a Change Format and nothing in Change to, the found text stays and is only formatted	设置了更改格式且“更改为”为空时，找到的文本保持不变，只更改其格式
+	With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	设置了查找格式时，只查找具有该格式的文本；“查找内容”为空时，查找所有具有该格式的文本
+	Word Spacing:	单词间距：
+	Words with at Least:	单词最少字符数：
+	Words, one per line:	单词，每行一个：
+	Workspace	工作区
+	Wrap Around Bounding Box	绕排定界框
+	Wrap Around Object Shape	绕排对象形状
+	Wrap Content	内容换行
+	X Offset:	X 位移：
+	X:	X:
+	Y Offset:	Y 位移：
+	Yellow	黄色
+	Your Recent Items	最近使用的项目
+	Zoom In	放大
+	Zoom Out	缩小
+	Zoom To	缩放至
+	[Any Style]	[任意样式]
+	[Automatic]	[自动]
+	[Basic Paragraph]	[基本段落]
+	[Basic] (working) ▾	[基本] (工作区) ▾
+	[Black] Overprint	[黑] 叠印
+	[Default]	[默认]
+	[No Group]	[无组]
+	[No Paragraph Style]	[无段落样式]
+	[None]	[无]
+	[None] — choose a colour on the ramp.	[无] — 在色带上选择一种颜色。
+	[Same style]	[相同样式]
+	bottom	底部
+	center	居中
+	characters	字符
+	chars	指定字符
+	digits	数字
+	discord.gg/artcraft — help, feedback and show-and-tell	discord.gg/artcraft — 帮助、反馈和展示
+	document	文档
+	dropcap	首字下沉
+	emSpace	全角空格
+	enSpace	半角空格
+	error	个错误
+	errors	个错误
+	for	行
+	forcedLineBreak	强制换行符
+	graphic	图形
+	hyphens	连字符
+	items	个项目
+	justify	两端对齐
+	letters	字母
+	line	行
+	lines	行
+	objects	个对象
+	pages	页
+	selection	选区
+	sentences	句子
+	stories	篇文章
+	story	文章
+	tab	制表符
+	text	文字
+	through	直到（包含）
+	top	顶部
+	unassigned	未指定
+	unused	未使用
+	up to	直到（不包含）
+	warnings	个警告
+	words	单词
+	x Height	x 字高
+	{count} characters don't fit	有 {count} 个字符溢出
+	{count} glyphs — click to insert at the text cursor	{count} 个字形 — 单击插入到文本光标处
+	{pages} Pages in {spreads} Spreads	共 {pages} 页，{spreads} 个跨页
+	⇧	⇧
+	⌃	⌃
+	⌘	⌘
+	⌥	⌥
+	⌥-click clears overrides	⌥-单击清除覆盖
+	▲ Modified	▲ 已修改
+	⚠ Missing	⚠ 缺失
+	⚠ out of date	⚠ 已过期

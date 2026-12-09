@@ -1,0 +1,30 @@
+{
+  "photocraft": {
+    "checked_files": 4612,
+    "changed": [],
+    "added": []
+  },
+  "vectorcraft": {
+    "checked_files": 3594,
+    "changed": [
+      "crates\\ui-egui\\src\\i18n\\zh-hans.tsv"
+    ],
+    "added": []
+  },
+  "designcraft": {
+    "checked_files": 938,
+    "changed": [
+      "crates\\ui-egui\\src\\i18n.rs"
+    ],
+    "added": [
+      "crates\\ui-egui\\src\\i18n\\zh_local.rs"
+    ]
+  },
+  "craft-i18n": {
+    "checked_files": 509,
+    "changed": [
+      "locales\\zh-hans\\photocraft.tsv"
+    ],
+    "added": []
+  }
+}

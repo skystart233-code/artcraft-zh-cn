@@ -1,0 +1,9 @@
+{
+  "dryRunWritesNothing": true,
+  "install": true,
+  "idempotentBackup": true,
+  "restore": true,
+  "wrongVersionRefused": true,
+  "wrongHashRefused": true,
+  "realInstallUnchanged": true
+}

@@ -1,0 +1,6 @@
+{
+  "suite": "craft-i18n-tests --test locales",
+  "passed": 19,
+  "failed": 0,
+  "ignored": 0
+}

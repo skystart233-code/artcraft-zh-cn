@@ -1,0 +1,23 @@
+{
+  "errors": [],
+  "apps": {
+    "photocraft": {
+      "supplement_rows": 2769,
+      "scanned_direct_literal_keys": 1668,
+      "scanned_keys_without_entry": [],
+      "scope": "direct translation calls in UI source only; dynamic strings, engine errors and plug-ins are not exhaustively covered"
+    },
+    "vectorcraft": {
+      "supplement_rows": 3069,
+      "scanned_direct_literal_keys": 2879,
+      "scanned_keys_without_entry": [],
+      "scope": "direct translation calls in UI source only; dynamic strings, engine errors and plug-ins are not exhaustively covered"
+    },
+    "designcraft": {
+      "supplement_rows": 953,
+      "scanned_direct_literal_keys": 614,
+      "scanned_keys_without_entry": [],
+      "scope": "direct translation calls in UI source only; dynamic strings, engine errors and plug-ins are not exhaustively covered"
+    }
+  }
+}

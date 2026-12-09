@@ -1,0 +1,20 @@
+{
+  "photocraft": {
+    "existing_rows": 2657,
+    "new_rows": 2704,
+    "changed_rows": 65,
+    "remaining_unresolved_rows": 0
+  },
+  "vectorcraft": {
+    "existing_rows": 10783,
+    "new_rows": 2901,
+    "changed_rows": 168,
+    "remaining_unresolved_rows": 0
+  },
+  "designcraft": {
+    "existing_rows": 2159,
+    "new_rows": 886,
+    "changed_rows": 67,
+    "remaining_unresolved_rows": 0
+  }
+}

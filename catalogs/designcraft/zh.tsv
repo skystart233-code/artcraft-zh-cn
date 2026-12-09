@@ -1,0 +1,955 @@
+# Local Simplified Chinese supplement. MIT OR Apache-2.0.
+# Original translations plus exact-key reuse from storytold Craft catalogs; provenance is recorded separately.
+	  Save  	存储  
+	  Update  	  更新  
+	% of all commits	占全部提交的 %
+	(any)	（任何）
+	(cycles)	（周期）
+	(modified)	（修改）
+	(unchanged)	（不变）
+	+ Add Version	+ 添加版本
+	+Bin	+Bin
+	+LOC	+LOC
+	180°	180°
+	90° CCW	逆时针 90°
+	90° CW	90° 顺时针
+	A command can have at most {n} shortcuts	一个命令最多可以有 {n} 个快捷键
+	A file per layout	每个布局一个文件
+	A linked text file can't be relinked in the browser	无法在浏览器中重新链接文本文件
+	A set with this name exists	存在具有该名称的集合
+	A, B, C, D...	A, B, C, D...
+	About	关于
+	Action	动作
+	Activate Panel	激活面板
+	Add Anchor Point Tool	添加锚点工具
+	Add Tab	添加选项卡
+	Add a shortcut to {label}	添加到 {label} 的快捷键
+	Add at least one version.	请至少添加一个版本。
+	Add to the name	添加到名称
+	Adjust layout	调整布局
+	Advance seconds	提前秒数
+	Affix in	贴在
+	Agates	玛瑙
+	Align To	对齐到
+	Align to Key Object	对齐关键对象
+	Align to Selection	对齐所选对象
+	Alignment	对齐
+	All Caps	全部大写字母
+	All Commands	所有命令
+	All Documents	所有文件
+	All Inks	所有墨水
+	All layouts in one PDF	一份 PDF 中的所有布局
+	All pages	所有页面
+	Allow	允许
+	Also used by {label}	也被{label}使用
+	Alt	替代
+	Alternate Layout Options…	替代布局选项…
+	Alternate layout	替代布局
+	Anchor	锚
+	Anchored Object Options	定位对象选项
+	Anchored Object Options…	定位对象选项…
+	Application	应用程序
+	Apply None	应用无
+	Apply Normal	应用正常
+	Apply Numbering & Section Options	应用编号和部分选项
+	Apply Parent	应用父版
+	Apply Text Attributes (Eyedropper)	应用文本属性（吸管）
+	Apply to:	应用于：
+	Approximated	近似值
+	ArtCraft App Page	ArtCraft 应用程序页面
+	ArtCraft Website	ArtCraft 网站
+	Artifact	神器
+	Asset	资产
+	Assets	资源
+	Assign	指定
+	Assign to Selected	分配给选定的
+	Assign {chord} to {label}	将 {chord} 分配给 {label}
+	At end	结束时
+	Attrs	属性
+	Author	作者
+	Auto Size	自动调整大小
+	Auto Tate-Chu-Yoko	自动直排内横排
+	Auto fit	自动适配
+	Auto size	自动调整尺寸
+	Auto size reference	自动尺寸参考
+	Auto-Size	自动调整大小
+	Auto-Sizing	自动调整大小
+	Axis	轴
+	Balance Columns	平衡栏
+	Bands	乐队
+	Based on Parent:	基于父版：
+	Based on:	基于：
+	Between Entry and Number:	条目和数字之间：
+	Binary assets added	新增二进制资源
+	Binary assets removed	删除二进制资源
+	Binding	装订
+	Binding:	装订：
+	Bleed, no marks	流血，无痕迹
+	Bookmarks panel	书签面板
+	Both pages of the parent spread	父版跨页的两个页面
+	Both pages of the spread	跨页的两页
+	Bottom:	底部：
+	Break Thread	断开文本串接
+	Bring Forward	前移一层
+	Built-in sets cannot be changed	内置集无法更改
+	Bullet Character	子弹字符
+	CMYK:	CMYK：
+	Cancel Import	取消导入
+	Cancel Preview	取消预览
+	Cancel the new shortcut	取消新的快捷键
+	Cancelled: the document the dialog was for has closed	已取消：该对话框所针对的文档已关闭
+	Caps Lock	大写锁定
+	Case	大小写
+	Cell Number:	手机号码：
+	Center Content	居中内容
+	Centimeters	厘米
+	Change Panel Layout	更改面板布局
+	Change Tab	更改选项卡
+	Change To	更改为
+	Change fill to:	将填充更改为：
+	Changed	改变了
+	Character Style	字符样式
+	Check Spelling	拼写检查
+	Check for Updates…	检查更新…
+	Chinese: Simplified	中文：简体
+	Chinese: Traditional	中文: 繁体
+	Choose a command…	选择一个命令…
+	Choose at least one layout.	至少选择一种布局。
+	Choose the folder holding the moved graphics	请选择移动后的图形所在的文件夹
+	Ciceros	西塞罗斯
+	Clear All Tabs	清除全部制表位
+	Clear Object Style Overrides	清除对象样式覆盖
+	Clear Rotation	清除旋转
+	Click a key to see its shortcuts	单击某个键即可查看其快捷键
+	Clipping Path Options…	剪切路径选项…
+	Close Panel	关闭面板
+	Close Window	关闭窗口
+	Closed Path	封闭路径
+	Color Blindness – Deuteranopia	色盲——绿色盲
+	Color Blindness – Protanopia	色盲 – 红色盲
+	Color Mode	色彩模式
+	Color Theme	色彩主题
+	Color Theme Tool	颜色主题工具
+	Color Theme…	颜色主题…
+	Color Type	颜色类型
+	Colors and Inks: {process} process, {spot} spot	颜色和油墨：{process} 工艺，{spot} 专色
+	Colour	颜色
+	Colour Picker	颜色选择器
+	Column Break	分栏符
+	Column gutter	柱天沟
+	Column width	列宽
+	Columns kind	柱类
+	Columns:	栏：
+	Command	命令
+	Command for {item}	{item} 的命令
+	Commands	命令
+	Commit Preview	提交预览
+	Commits	提交
+	Community	社区
+	Company	公司
+	Compress Images	压缩图像
+	Conditional Text	条件文本
+	Conflicts	冲突
+	Content Collector Tool	内容收集器工具
+	Content Placer Tool	内容置入工具
+	Context:	背景：
+	Continue across stories	继续浏览文章
+	Contributors	贡献者
+	Convert Direction Point Tool	转换方向点工具
+	Convert Rows	转换行
+	Copies	份数
+	Copy	拷贝
+	Copy Report	复制报告
+	Copy the file into the document	将文件拷贝到文档中
+	Copyright Symbol	著作权符号
+	Corner Options	角选项
+	Corner Size	角尺寸
+	Corners	转角
+	Couldn't write recovery data: {error}	无法写入恢复数据：{error}
+	Cover image	封面图片
+	Create Guides	创建指南
+	Create Links When Placing Text Files	放置文本文件时创建链接
+	Ctrl	控制键
+	Current shortcuts	当前快捷键
+	Current shortcuts:	当前快捷键：
+	Currently Rendered With	目前渲染为
+	Currently assigned to:	目前分配给：
+	Dark	深色
+	Data Fields	数据字段
+	Data Merge Options	数据合并选项
+	Default: {chord}	默认：{chord}
+	Define Cross-Reference Format	定义交叉引用格式
+	Define Lists	定义列表
+	Define Text Variable	定义文本变量
+	Definition	清晰度
+	Delete Alternate Layout	删除备用布局
+	Delete Anchor Point Tool	删除锚点工具
+	Delete Character Style	删除字符样式
+	Delete Character Style…	删除字符样式…
+	Delete Document Preset	删除文档预设
+	Delete Paragraph Style…	删除段落样式…
+	Delete Parent	删除父版
+	Delete Points	删除点
+	Delete Surrounding Text	删除周围的文字
+	Delete Table	删除表
+	Delete Type from Path	从路径中删除文字
+	Delete the character style "{name}"?	删除字符样式“{name}”？
+	Delete the paragraph style "{name}"?	删除段落样式“{name}”？
+	Delete the set “{set}”?	删除集合“{set}”？
+	Deselect Guides	取消选择参考线
+	DesignCraft Updates	DesignCraft 更新
+	DesignCraft Website	设计工艺网站
+	DesignCraft on GitHub	GitHub 上的 DesignCraft
+	DesignCraft page	设计工艺页面
+	Detail pane size	细节窗格尺寸
+	Detect Edges	检测边缘
+	Dir	目录
+	Direct Selection Tool	直接选择工具
+	Discretionary Hyphen	任意连字符
+	Display name	显示名称
+	Distribute Rows Evenly	均匀分布行
+	Document CMYK	文档 CMYK
+	Document Endnote Options	文档尾注选项
+	Document Footnote Options	文档脚注选项
+	Document RGB	文档 RGB
+	Don't Save	不存储
+	Done	完成
+	Double Left Quotation Marks	左双引号
+	Double Right Quotation Marks	右双引号
+	Drag Rows or Columns	拖动行或列
+	Dry run	试运行
+	Duplicate	复制
+	Duplicate Alternate Layout	重复的替代布局
+	Duplicate Parent Spread	复制父版跨页
+	Duplicate version	重复版本
+	EPUB Split Document	EPUB 分割文档
+	Edit/Interface Language	编辑/界面语言
+	Edit/Spelling	编辑/拼写
+	Edit/Transparency Blend Space	编辑/透明度混合空间
+	Edit/Transparency Flattener Presets	编辑/透明度拼合器预设
+	Ellipse Frame Tool	椭圆框架工具
+	Ellipse Tool	椭圆工具
+	Ellipsis	删节号
+	Em Dash	长破折号
+	Em Space	全角空格
+	Email Address:	电子邮件地址：
+	Embed fonts	嵌入字体
+	Embedded images: {embedded}	嵌入图像：{embedded}
+	En Dash	短破折号
+	En Space	半角空格
+	End	结束
+	Entry Style:	条目样式：
+	Equal fixed heights for the selected rows; cell text may become overset.	所选行的固定高度相等；单元格文本可能会溢出。
+	Erase Tool	擦除工具
+	Essentials Classic	基本功能（传统）
+	Even Page Break	偶数分页符
+	Expand	扩展
+	Export EPUB	导出EPUB
+	Export EPUB (Fixed Layout)	导出 EPUB（固定布局）
+	Export EPUB (Reflowable)	导出 EPUB（可回流焊）
+	Export HTML	导出 HTML
+	Export IDML	导出IDML
+	Export Layouts and Versions	导出布局和版本
+	Export Layouts and Versions…	导出布局和版本…
+	Export Layout…	导出布局…
+	Export PDF (Interactive)	导出 PDF（交互式）
+	Export Page as PNG	将页面导出为 PNG
+	Export PowerPoint…	导出 PowerPoint…
+	Export Text	导出文本
+	Export XML	导出XML
+	Export a PDF, IDML or package to share — no cloud account needed.	导出 PDF、IDML 或包进行共享 — 无需云帐户。
+	Export to Folder	导出到文件夹
+	Exported {n} files	已导出 {n} 个文件
+	Export…	导出…
+	Extension	扩展
+	Extract Color Theme	提取颜色主题
+	Extras	显示额外内容
+	Eyedropper Tool	吸管工具
+	Facing pages	对页
+	Family	家庭
+	Figure Space	数字空格
+	File/Export	文件/导出
+	Files to export: {n}	要导出的文件：{n}
+	Fill	填充
+	Filter:	滤镜：
+	Find What	查找内容
+	Find fill:	查找填充：
+	First baseline	首行基线
+	First baseline min	首行基线最小值
+	First commit	首次提交
+	Fit Content to Frame	使内容适合框架
+	Fit to	适合
+	Fixed Keys	固定键
+	Fixed layout	固定布局
+	Flatten	拼合
+	Flush Space	齐平空间
+	Folder name	文件夹名称
+	Font Style	字体样式
+	Font size	字号
+	Fonts: {used} in use, {missing} unavailable	字体：{used} 正在使用，{missing} 不可用
+	Forced Line Break	强制换行
+	Form Field Type	表单字段类型
+	Format	格式
+	Formatting Affects Text	格式影响文本
+	Found	找到了
+	Frame Break	框架分隔符
+	Free Transform Tool	自由变换工具
+	From	从
+	Full screen	全屏
+	GREP	GREP
+	Gap Tool	间隙工具
+	Generate Index	生成索引
+	Generate Live Caption	生成实时字幕
+	Georgian	格鲁吉亚语
+	Get Cell Diagonal Lines	获取单元格对角线
+	Get Cell Stroke	获取单元格描边
+	Get Tabs	获取标签
+	Global Light	全球之光
+	Go to Conflict	转到冲突项
+	Grab bag	列表
+	Gradient Feather Tool	渐变羽化工具
+	Gradient Swatch Tool	渐变样本工具
+	Graphic	图形
+	Grep	格雷普
+	Group:	编组：
+	Hair Space	极细空格
+	Hand Tool	抓手工具
+	Heading	标题
+	Heading style	标题样式
+	Hidden	已隐藏
+	Hide Guides	隐藏参考线
+	High Contrast	高对比
+	High Resolution	高分辨率
+	Historical Forms	历史形式
+	Horizontal Kana	横假名
+	Hyphenation…	断字…
+	I, II, III, IV...	I, II, III, IV...
+	IT	信息技术
+	Identifier	标识符
+	Idml	伊德米尔
+	Ids	识别号
+	Import	导入
+	Import InDesign Shortcut Set	导入 InDesign 快捷键集
+	Import Warnings	Import Warnings
+	Import XML	Import XML
+	Import as New Set	Import as New Set
+	Import cancelled: the originating document has closed	导入已取消：原始文档已关闭
+	Import “{set}”	Import “{set}”
+	Imported	已导入
+	Imported as “{set}”	Imported as “{set}”
+	Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	已从“{set}”导入 {count} 个快捷键；{unmatched} 项未匹配，{unreadable} 项无法读取。
+	Import…	导入…
+	InDesign Shortcut Set (Show Set text)	InDesign 快捷键集（显示集文本）
+	Inches	英寸
+	Include Paragraph Styles:	包括段落样式：
+	Include inside edges	包括内边缘
+	Include prefix	包含前缀
+	Indent	缩进
+	Indent to Here	缩进至此处
+	Ink Limit	油墨限制
+	Ink Limit 300%	墨水限制 300%
+	Insert Anchored Object	插入定位对象
+	Insert Anchored Object…	插入定位对象…
+	Insert Cross-Reference	插入交叉引用
+	Insert Field	插入字段
+	Insert Math Expression	插入数学表达式
+	Instructions	使用说明
+	Intent	意图
+	Internet Standard RGB (sRGB)	互联网标准 RGB (sRGB)
+	Invalid panel layout; restored the default dock	面板布局无效；已恢复默认停靠区
+	Join the ArtCraft Discord	加入 ArtCraft Discord
+	Join the community	加入社区
+	Jump Object	上下型绕排
+	Justification Alternates	替代理由
+	Keep Both	两者都保留
+	Keep Options	跨行选项
+	Keep Options…	跨行选项…
+	Keep the graphic in a file and link to it	保留外部图形文件并建立链接
+	Keep within column	保持在列内
+	Kenten	着重号
+	Kerning	字偶间距
+	Kerning/Tracking Step	字偶间距/字距调整增量
+	Kerning/Tracking:	字偶间距/字距调整：
+	Key Object	关键对象
+	Key: {key}	按键：{key}
+	Keyboard	键盘
+	Keyboard Shortcuts (JSON)	键盘快捷键 (JSON)
+	Keyboard: US	键盘：美国
+	Keyboard: US (macOS)	键盘：美国 (macOS)
+	Kind	类型
+	Label	标签
+	Last commit	最近提交
+	Latex	乳胶
+	Layout Options	布局选项
+	Layout page	布局页面
+	Layout/Index	版面/索引
+	Layout/Pages	版面/页面
+	Left	左侧
+	Left:	左侧：
+	Legacy Macintosh RGB	旧版 Macintosh RGB
+	Legal	法律用纸
+	Letter	信纸
+	Letter - Half	信 - 一半
+	Light	浅色
+	Line Tool	直线工具
+	Line breaks	换行符
+	Line delta	行数变化
+	Lines +/−	行数 +/−
+	Lines added	新增行数
+	Lines deleted	删除行数
+	Links and Images: {found} linked, {modified} changed, {missing} not found	链接和图像：{found}已链接，{modified}已更改，{missing}未找到
+	List Composite Fonts	列出复合字体
+	List Styles in File	列出文件中的样式
+	Load Character Styles…	载入字符样式…
+	Load DTD	加载DTD
+	Load Paragraph Styles…	载入段落样式…
+	Load Styles…	加载样式…
+	Load Swatches	载入色板
+	Load cursor	加载光标
+	Localized Forms	本地化表格
+	Lock Workspace	锁定工作区
+	Low Resolution	低分辨率
+	Margins:	边距：
+	Mark Positioning	标记定位
+	Marker	标记
+	Marks	标记
+	Matched without change	匹配无变化
+	Maximize/Restore Window	最大化/恢复窗口
+	Measure Tool	度量工具
+	Medium Dark	中深色
+	Medium Light	中浅色
+	Medium Resolution	中分辨率
+	Menus	菜单
+	Merged PRs	已合并的 PR
+	Message	信息
+	Message:	信息：
+	Millimeters	毫米
+	Minimize Window	最小化窗口
+	Minimum Height	最低高度
+	Minimum Width	最小宽度
+	Minimum height	最低高度
+	Minimum width	最小宽度
+	Minus Back	减去底层
+	Missing only	仅缺少
+	Mobile 1080 × 1920	手机1080×1920
+	Mobile 390 × 844	移动390×844
+	Mode	模式
+	Models	模型
+	Modifier on	修改器开启
+	Monitor RGB	显示器 RGB
+	More	较多
+	Move Column Guide	移动列指南
+	Move Guides	移动指南
+	Move Pages	移动页面
+	Move Panel	移动面板
+	Move Tab	移动选项卡
+	Move Window	移动窗口
+	Name (A–Z)	名称 (A–Z)
+	New Cell Style	新建单元格样式
+	New Condition	新状况
+	New Hyperlink	新建超链接
+	New Hyperlink Destination	新的超链接目标
+	New Layer	新建图层
+	New Page Reference	新页面参考
+	New Parent	新建父版
+	New Parent…	新建父版…
+	New Set…	新建组…
+	New Stroke Style	新建描边样式
+	New Table Style	新建表样式
+	New shortcut:	新快捷键：
+	New shortcut: {chord}	新快捷键：{chord}
+	Next Page Number	下一页码
+	No Line Breaks	无换行符
+	No contributor data was built into this copy.	此副本未内置贡献者数据。
+	No matches	没有匹配项
+	No model credits were built into this copy.	此副本未内置模型致谢。
+	Nonbreaking Hyphen	不断行连字号
+	Nonbreaking Space	不断行空格
+	None (keep transparency)	无 (保留透明度)
+	Not assigned	未分配
+	Not changed	没有改变
+	Not matched	不匹配
+	Note Tool	注释工具
+	Nothing uses this key	没有任何东西使用这个键
+	Now used by {label}	现在由 {label} 使用
+	Number	数量
+	Number of Pages	页数
+	Numbering & Section Options	编号和部分选项
+	OK	确定
+	Object Style	对象样式
+	Object Styles	对象样式
+	Object point	物点
+	Object/Anchored Object	对象/锚定对象
+	Object/Arrange	对象/排列
+	Object/Captions	对象/标题
+	Object/Clipping Path	对象/剪切路径
+	Object/Content	对象/内容
+	Object/Convert Point	对象/转换点
+	Object/Convert Shape	对象/转换形状
+	Object/Effects	对象/效果
+	Object/Fitting	对象/配件
+	Object/Pathfinder	对象/路径查找器
+	Object/Paths	对象/路径
+	Object/Select	对象/选择
+	Object/Transform	对象/变换
+	Object/Transform Again	对象/再次变换
+	Object:	对象：
+	Odd Page Break	奇数分页符
+	On	开
+	On Release Action	释放时动作
+	Opening cancelled	开业取消
+	Opening {name}…	正在打开 {name}…
+	Optical Margin Size	光学余量尺寸
+	Option	选项
+	Org	组织
+	Organization:	组织：
+	Orientation	方向
+	Other Styles:	其他样式：
+	PDF import cancelled: the originating document has closed	PDF 导入已取消：原始文档已关闭
+	PRs	PR
+	Package	打包
+	Page Break	分页符
+	Page Number:	页码：
+	Page Options	页面选项
+	Page Tool	页面工具
+	Page break before	之前分页
+	Page layout	页面布局
+	Panel or context	面板或上下文
+	Para style	段落样式
+	Paragraph Return	段落返回
+	Paragraph Style	段落样式
+	Paragraph Symbol	段落符号
+	Paragraphs	段落
+	Parent	父版
+	Parent Options	父版选项
+	Parent Options…	父版选项…
+	Parent Page Size	父版页面大小
+	Parent Pages	父版页面
+	Parent:	父版：
+	Pattern	图案
+	Pdf	pdf
+	Pdf crop	PDF 裁剪
+	Pdf page	PDF页面
+	Pen Tool	钢笔工具
+	Pencil Tool	铅笔工具
+	Phone	电话
+	Picas	派卡
+	Pin Bar Position	固定任务栏位置
+	Pixels	像素
+	Place with Import Options	具有导入选项的位置
+	Points	点
+	Polygon Frame Tool	多边形框架工具
+	Polygon Tool	多边形工具
+	Pos	位置
+	Postcard	明信片
+	Prefix	前缀
+	Preflight	预检
+	Preflight Panel…	预检面板…
+	Preset name	预设名称
+	Preset saved.	预设已存储。
+	Press keys…	请按快捷键…
+	Preview Change	预览更改
+	Preview Record	预览记录
+	Previous Page Number	上一页页码
+	Primary text frame	主要文本框架
+	Print Booklet	打印小册子
+	Print each layout separately	单独打印每个布局
+	Print: marks + bleed	打印：标记+出血
+	Printer	打印机
+	Proportional Lining	比例内衬数字
+	Proportional Metrics	比例度量
+	Punctuation Space	标点空格
+	Put each version in its own folder	将每个版本放在自己的文件夹中
+	Quality 	品质 
+	Quarter Space	四分之一空格
+	Quick Apply	快速申请
+	RGB:	RGB：
+	Range:	范围：
+	Rasterize	栅格化
+	Real name	真实姓名
+	Recent Files	最近使用的文件
+	Rect	矩形
+	Rectangle Frame Tool	矩形框架工具
+	Rectangle Tool	矩形工具
+	Redefine Character Style	重新定义字符样式
+	Redefine Paragraph Style	重新定义段落样式
+	Redefine styles	重新定义样式
+	Ref	参考号
+	Ref char style	引用字符样式
+	Ref position	参考位置
+	Reference Point	参考点
+	Registered Trademark Symbol	注册商标符号
+	Relink	重新链接
+	Relink to Folder	重新链接到文件夹
+	Relinked {count}	重新链接 {count}
+	Reload Fonts	重新加载字体
+	Remove Data Source	删除数据源
+	Remove Existing Ruler Guides	删除现有的标尺参考线
+	Remove Field	删除字段
+	Remove Frame from Thread	从文本串接中移除框架
+	Remove existing	删除现有的
+	Remove version	删除版本
+	Remove {chord} from {label}	从 {label} 中删除 {chord}
+	Remove »	删除 »
+	Rename…	重命名…
+	Reorder Objects	重新排序对象
+	Replace All	全部替换
+	Replace All updates this font throughout text and styles. Done keeps remaining fallback fonts.	全部替换会在整个文本和样式中更新此字体。完成后保留剩余的后备字体。
+	Replace Existing Table of Contents	替换现有目录
+	Replace File?	替换文件？
+	Replace with:	替换为：
+	Report an Issue	报告问题
+	Report an issue	报告问题
+	Reset All	全部重置
+	Reset All…	全部重置…
+	Reset Bar Position	重置任务栏位置
+	Resize Row or Column	调整行或列的大小
+	Resize Window	调整窗口大小
+	Restart	重新启动
+	Restore every default shortcut in this set?	恢复该组中的每个默认快捷键？
+	Restore the default for {label}	恢复{label}的默认值
+	Reverse the order	反转顺序
+	Revert	恢复
+	Revert Set	恢复设置
+	Right	右侧
+	Right Indent Tab	右缩进选项卡
+	Right:	右侧：
+	Roman Italics	西文斜体
+	Rotate Tool	旋转工具
+	Rotation	旋转
+	Row gutter	行天沟
+	Rows	行
+	Rows:	行：
+	Ruby	拼音
+	Ruby:	拼音：
+	Ruby…	拼音…
+	Rule	规则
+	Ruler Zero Point	标尺零点
+	Run in	磨合
+	Save	存储
+	Save As	存储为
+	Save As…	存储为…
+	Save Recovery Data	存储恢复数据
+	Save Swatches for Exchange	存储样本以供交换
+	Save Swatches for Exchange…	存储交换用色板…
+	Save a Copy	存储副本
+	Save a Copy…	存储副本…
+	Save changes to “{set}”?	将更改存储到“{set}”？
+	Save recovery data every:	存储恢复数据间隔：
+	Saved	已存储
+	Saved Presets	已存储的预设
+	Saved to {path}	已存储到 {path}
+	Saves which bars show and where the panels are.	存储显示哪些栏以及面板所在的位置。
+	Scale Tool	比例缩放工具
+	Scissors Tool	剪刀工具
+	Scope	范围
+	Screen	滤色
+	Scripts	脚本
+	Search by key	按键搜索
+	Section Marker	部分标记
+	Section Symbol	章节符号
+	Section headings	章节标题
+	Select Guide	选择指南
+	Select Page	选择页面
+	Select Paragraph	选择段落
+	Select Parent Page	选择父版页面
+	Select Sentence	选择句子
+	Select Story	选择文章
+	Select Table	选择表
+	Select Text Unit	选择文本单位
+	Select a command first	首先选择一个命令
+	Select a command to see and change its shortcuts	选择一个命令以查看和更改其快捷键
+	Select an object to color its fill or stroke.	选择一个对象为其填充或描边着色。
+	Selection Tool	选择工具
+	Send Backward	后移一层
+	Sent {count} page(s) to {printer}	已将 {count} 页发送至 {printer}
+	Sentence case	句首大写
+	Separating…	正在分色…
+	Separator	分离器
+	Set Composite Font	设置复合字体
+	Set OpenType Features	设置 OpenType 功能
+	Set name:	设定名称：
+	Set:	集：
+	Shape	形状
+	Shear	倾斜
+	Shear Tool	倾斜工具
+	Shift	转变
+	Shortcut	快捷键
+	Shortcut Sets	快捷键集
+	Show the Typography panel	显示版式面板
+	Show:	显示：
+	Shows the plates the exported PDF prints.	显示导出的 PDF 将打印的色版。
+	Simulate Paper Color	模拟纸张颜色
+	Single Left Quotation Mark	左单引号
+	Single Right Quotation Mark	右单引号
+	Sixth Space	六分之一空格
+	Skew:	斜切：
+	Skipped	跳过
+	Smart Guide Options	智能指南选项
+	Smooth Tool	平滑工具
+	Space	空间
+	Space after	之后的空格
+	Space before	前面有空格
+	Space between	之间的空间
+	Span columns	跨列
+	Spread:	跨页：
+	Start	开始
+	Start Page #	起始页#
+	Start at	开始于
+	Start number	起始编号
+	Start page	起始页
+	Step and Repeat	步骤和重复
+	Stop Preview	停止预览
+	Story Column Direction	文章栏方向
+	Story Editor — {count} words	文章编辑器 — {count} 个字
+	Story Options	文章选项
+	Story {story} ← story {parent}	文章 {story} ← 文章 {parent}
+	Straight Double Quotation Marks	直双引号
+	Straight Single Quotation Mark (Apostrophe)	直单引号（撇号）
+	Stroke Behind Fill	填充后的描边
+	Stroke Weight	描边粗细
+	Styles in Table of Contents	目录中的样式
+	Stylistic Alternates	样式替代字形
+	Stylistic Set	文体集
+	Subject	主体
+	Subject:	主题：
+	Subpath	子路径
+	Subscript:	下标：
+	Suffix	后缀
+	Suggestions	建议
+	Suggestions ({n})	建议 ({n})
+	Summarize…	摘要…
+	Super	超级
+	Superscript:	上标：
+	Swap Text Fill and Stroke	交换文本填充和描边
+	Swatch Name	样本名称
+	Table of Contents	目录
+	Table/Convert Cell Type	表格/转换单元格类型
+	Table/Delete	表/删除
+	Table/Insert	表格/刀片
+	Table/Select	表/选择
+	Tablet 1024 × 1366	平板电脑1024×1366
+	Tabloid	小报
+	Tabular Lining	等宽内衬数字
+	Tagged	已标记
+	Take It	拿走它
+	Take It and Go to Conflict	接受它并走向冲突
+	Taken from other commands	取自其他命令
+	Target	目标
+	Tate-Chu-Yoko	直排内横排
+	Text Anchor	文本锚点
+	Text Color	文本颜色
+	Text:	文本：
+	The document has one layout: all its pages are exported.	该文档具有一种布局：导出其所有页面。
+	The file is too large	文件太大
+	The name is empty, too long or has control characters	名称为空、太长或包含控制字符
+	The scope {scope} is unknown	范围 {scope} 未知
+	The selected fonts have no OpenType features.	所选字体没有 OpenType 功能。
+	The set was not found	找不到该集
+	There are too many sets	套装太多了
+	Thin Space	细空格
+	Third Space	三分之一空格
+	This command is unknown	该命令未知
+	This document uses unavailable fonts. Choose replacements, or select Done to continue with fallback fonts.	本文档使用不可用的字体。选择替换字体，或选择“完成”继续使用后备字体。
+	This file is from a newer version (format {n})	该文件来自较新版本（格式 {n}）
+	This is not a craft-keymap file	这不是工艺键映射文件
+	This is not a shortcut set file	这不是快捷键设置文件
+	This page	本页
+	This page is	此页面是
+	This story was edited in the layout: you'll be asked before those edits are replaced	该文章已在布局中进行编辑：在替换这些编辑之前，系统会询问您
+	This style is in use. Text using it will be reassigned to:	这种风格正在使用中。使用它的文本将被重新分配给：
+	Thread Text Frames	串接文本框架
+	Threshold	阈值
+	Tint	色调
+	Title	标题
+	Title Case	词首大写
+	Title:	标题：
+	To Body	身体
+	To Footer	至页脚
+	To Header	至标题
+	To family	致家人
+	To spread	到跨页
+	To style	目标样式
+	Toc title	目录标题
+	Toggle Text and Cell Selection	切换文本和单元格选择
+	Tolerance	容差
+	Too many shortcuts are assigned	分配的快捷键过多
+	Tools	工具
+	Top:	顶部：
+	Topics	主题
+	Trademark Symbol	商标符号
+	Transform Again Individually	再次分别变换
+	Transform Sequence Again	再次变换序列
+	Transform Sequence Again Individually	再次分别变换序列
+	Transition	过渡
+	Trim	修边
+	Type & Tables	文字和表
+	Type Tool	文字工具
+	Type on a Path Options	路径文字选项
+	Type on a Path Tool	路径文字工具
+	Type/Bulleted and Numbered Lists	文字/项目符号和编号列表
+	Type/Change Case	文字/更改大小写
+	Type/Hyperlinks & Cross-References	文字/超链接和交叉引用
+	Type/Insert Break Character	文字/插入分隔符
+	Type/Insert Special Character/Hyphens and Dashes	键入/插入特殊字符/连字符和破折号
+	Type/Insert Special Character/Markers	文字/插入特殊字符/标记
+	Type/Insert Special Character/Other	文字/插入特殊字符/其他
+	Type/Insert Special Character/Quotation Marks	键入/插入特殊字符/引号
+	Type/Insert Special Character/Symbols	文字/插入特殊字符/符号
+	Type/Insert White Space	文字/插入空格
+	Type/Proof Setup	文字/校样设置
+	Type/Rotate Spread	文字/旋转跨页
+	Type/Separations Preview	文字/分色预览
+	Type/Story Direction	文字/文章方向
+	Type/Text Variables	文字/文本变量
+	Type/Track Changes	文字/修订
+	Type/Type on a Path	文字/路径文字
+	Type…	文字…
+	URL:	URL：
+	Unassigned	未分配
+	Units	单位
+	Unreadable	无法阅读
+	Unsaved Changes	未保存的更改
+	Update Data Source	更新数据源
+	Update check is not supported in the web browser.	网页浏览器不支持检查更新。
+	Url	网址
+	Use	使用
+	Use Default	使用默认值
+	Use minimum height	使用最小高度
+	Use minimum width	使用最小宽度
+	Username	用户名
+	VA	VA
+	Validate from Root Element	从根元素验证
+	Value	值
+	Versions	版本
+	Vertical Type Tool	直排文字工具
+	Vertical Type on a Path Tool	直排路径文字工具
+	View/Display Performance	查看/显示性能
+	View/Extras	视图/显示额外内容
+	View/Grids & Guides	视图/网格和参考线
+	View/Proof Setup	视图/校样设置
+	View/Rotate Spread	视图/旋转跨页
+	View/Screen Mode	视图/屏幕模式
+	View/Separations Preview	视图/分色预览
+	View/Structure	视图/结构
+	Visible	可见
+	Warichu	双行夹注
+	Web 1024 × 768	网页1024×768
+	Web 1366 × 768	网页 1366 × 768
+	Web 1920 × 1080	网页 1920 × 1080
+	Will change	会改变
+	Win	赢
+	Window/Arrange	窗口/排列
+	Window/Interactive	窗口/互动
+	Window/Interface Color Theme	窗口/界面颜色主题
+	Window/Output	窗口/输出
+	Window/Panels	窗户/面板
+	Window/Type & Tables	窗口/文字和表
+	Window/Utilities	窗口/实用程序
+	With Shortcut	有快捷键
+	Word	Word
+	Working CMYK	工作 CMYK
+	X offset	X 偏移
+	X relative	X 亲属
+	Y offset	Y 轴偏移
+	Y:	Y：
+	Zoom Tool	缩放工具
+	[Custom]	[定制]
+	[No Language]	[无语言]
+	a, b, c, d...	a, b, c, d...
+	empty shortcut	空的快捷键
+	i, ii, iii, iv...	i, ii, iii, iv...
+	image editing	图像编辑
+	in a context that is not imported	在未导入的上下文中
+	key sequences are not supported	不支持按键序列
+	layer	层
+	layers	层数
+	line {n}	第 {n} 行
+	lowercase	小写
+	modifier {key} given twice	修饰符 {key} 给出两次
+	more than one command fits	多个命令适合
+	motion graphics and visual effects	动态图形和视觉效果
+	no command has this name	没有命令具有此名称
+	not separated	未分色
+	numeric keypad key read as main key	数字小键盘上的按键被读作主键
+	only a command of the other kind fits (tool or menu command)	仅适合其他类型的命令（工具或菜单命令）
+	photo library and raw development	照片库和原始开发
+	press keys	按键
+	reading, organizing and protecting PDFs	阅读、组织和保护 PDF
+	reserved by the system	系统保留
+	taken by a later entry	由后来的条目采取
+	taken by {label}	已由{label}占用
+	the default printer	默认打印机
+	the scope is unknown	范围未知
+	the scope name is not valid	范围名称无效
+	the set's shortcuts could not be added	无法添加该集的快捷键
+	the shortcut has no key	快捷键没有键
+	the shortcut is too long	快捷键太长
+	the shortcuts could not be removed	无法删除快捷键
+	unknown key {key}	未知密钥 {key}
+	unknown modifier {key}	未知修饰符 {key}
+	unsupported modifier {key}	不支持的修饰符 {key}
+	vector illustration	矢量图
+	video editing, color and sound	视频编辑、色彩和声音
+	{chord} (Default)	{chord}（默认）
+	{chord} (press again for a double press)	{chord}（再次按下可设置为双击）
+	{chord} ({scope})	{chord} ({scope})
+	{chord} is reserved by the system	{chord} 被系统保留
+	{chord} was removed from {label}	{chord} 已从 {label} 中删除
+	{chord}: {label}	{chord}: {label}
+	{contributors} contributors · {commits} commits	{contributors} 贡献者 · {commits} 提交
+	{count} conflict(s): {names}	{count} 个冲突：{names}
+	{count} match(es)	{count} 场比赛
+	{count} replacement(s) made	进行了 {count} 次更换
+	{count} shortcuts are reserved by the system and were left out.	{count} 个快捷键被系统保留并被排除在外。
+	{key}: listed more than once	{key}：多次列出
+	{key}: no command has this name	{key}：没有命令具有此名称
+	{key}: part of the entry was dropped	{key}：部分条目被删除
+	{key}: the scope in “{text}” is unknown	{key}：“{text}”中的范围未知
+	{key}: {text} is reserved by the system	{key}：{text}为系统保留
+	{key}: “{text}” is not a shortcut ({error})	{key}：“{text}”不是快捷键（{error}）
+	{label} (Changed)	{label}（已更改）
+	{label} (cycles)	{label}（循环）
+	{label} ({scope})	{label} ({scope})
+	{label} ({scope}, both work)	{label}（{scope}，两者都有效）
+	{label} keeps its shortcuts (matched by a panel menu name)	{label} 保留其快捷键（与面板菜单名称匹配）
+	{label}: press keys	{label}：请按键
+	{label}: {chord}	{label}: {chord}
+	{label}: {chord} (Now used by {holder})	{label}：{chord}（现在由{holder}使用）
+	{label}: {name} (double-click: Color Picker)	{label}：{name}（双击：颜色选择器）
+	{menu} Menu	{menu}菜单
+	{name}: import cancelled while a dialog is open; choose the file again	{name}：对话框打开时导入被取消；再次选择文件
+	{name}: {count} step(s) done	{name}：已完成 {count} 步
+	{n} command changed	{n} 命令已更改
+	{n} command will change	{n} 命令将会改变
+	{n} commands changed	{n} 个命令已更改
+	{n} commands will change	{n} 个命令将会改变
+	{n} entries cut at a limit	{n} 个条目已被削减
+	{n} entries were ignored: too many commands	{n} 个条目被忽略：命令太多
+	{n} entry cut at a limit	{n} 个条目被限制
+	{n} entry was ignored: too many commands	{n} 条目被忽略：命令太多
+	{n} item could not be read	无法读取 {n} 项
+	{n} item not matched	{n} 项不匹配
+	{n} item without a shortcut	{n} 项没有快捷键
+	{n} items could not be read	无法读取 {n} 项
+	{n} items not matched	{n} 项不匹配
+	{n} items without a shortcut	{n} 项没有快捷键
+	{n} key read approximately	{n} 键读取大约
+	{n} keys read approximately	{n} 个键读取大约
+	{n} saved shortcut could not be used	无法使用 {n} 个已存储的快捷键
+	{n} saved shortcuts could not be used	无法使用 {n} 个已存储的快捷键
+	{n} shortcut also works in another scope	{n} 快捷键也适用于其他范围
+	{n} shortcut is assigned more than once	{n} 快捷键被分配多次
+	{n} shortcuts also work in another scope	{n} 快捷键也适用于其他范围
+	{n} shortcuts are assigned more than once	{n} 个快捷键被分配多次
+	{panel} Panel	{panel}面板
+	{title} ({n})	{title} ({n})
+	{title}: {set}	{title}: {set}
+	« Add	« 添加
+	ΔLOC	ΔLOC
+	“{file}” already exists. Do you want to replace it?	“{file}”已经存在。你想更换它吗？
+	“{}” has been edited in this layout. Updating replaces those edits with the text from the file.	“{}”已在此布局中进行编辑。更新会将这些编辑替换为文件中的文本。
+	“{}” has changes that are not saved. Save them before closing?	“{}”有未存储的更改。关闭前存储它们吗？
+	−Bin	删除资源
+	−LOC	−LOC
+	⚠ {chord} is used by {label}	⚠ {chord} 由 {label} 使用

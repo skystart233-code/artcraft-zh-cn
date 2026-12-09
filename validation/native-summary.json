@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-09",
+  "platform": "Windows x86_64",
+  "scope": "Native smoke tests on local builds of the pinned sources and catalogs; CI release rebuilds run version, packaging and static checks.",
+  "apps": {
+    "photocraft": {
+      "version": "0.24.4",
+      "passed": true,
+      "checks": {
+        "pixel_equal": true,
+        "document_fields_equal": true,
+        "layers_equal": true
+      },
+      "saved_file_bytes": 25568,
+      "accessibility_nodes": 256,
+      "chinese_ui_screenshot_reviewed": true
+    },
+    "vectorcraft": {
+      "version": "0.25.3",
+      "passed": true,
+      "checks": {
+        "render_equal": true,
+        "export_svg_parsed": true
+      },
+      "saved_file_bytes": 39534,
+      "accessibility_nodes": 195,
+      "chinese_ui_screenshot_reviewed": true
+    },
+    "designcraft": {
+      "version": "0.22.0",
+      "passed": true,
+      "checks": {
+        "pageCount": true,
+        "spreads": true,
+        "stories": true,
+        "layers": true,
+        "paragraphStyles": true,
+        "characterStyles": true,
+        "parents": true,
+        "swatches": true,
+        "settings": true
+      },
+      "saved_file_bytes": 446169,
+      "accessibility_nodes": 190,
+      "chinese_ui_screenshot_reviewed": true
+    }
+  }
+}

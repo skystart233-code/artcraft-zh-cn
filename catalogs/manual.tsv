@@ -1,0 +1,179 @@
+# Manual review of dynamic text and plural forms. MIT OR Apache-2.0.
+	About {app}	关于 {app}
+	Apply {option}: {state}	应用{option}：{state}
+	Autosave failed: {error}	自动存储失败：{error}
+	Backend: {backend} ({type})	后端：{backend}（{type}）
+	Cancelled {label}	已取消{label}
+	Color management: {error}	色彩管理：{error}
+	Could not read Image Processor settings: {error}	无法读取图像处理器设置：{error}
+	Could not rename the action: {error}	无法重命名动作：{error}
+	Couldn't save preferences: {error}. Retrying…	无法存储首选项：{error}。正在重试…
+	Data Set: {name}  ({index}/{total})	数据组：{name}（{index}/{total}）
+	Display profiles: {reason}	显示器配置文件：{reason}
+	Drawn on the CPU: {reason}. Click for System Info.	正在使用 CPU 绘制：{reason}。单击查看系统信息。
+	Export As: {name}	导出为：{name}
+	Exported to {file}	已导出到 {file}
+	Fallback: {reason}	回退原因：{reason}
+	Graphics adapter: {adapter}	图形适配器：{adapter}
+	Hide {app}	隐藏 {app}
+	Image compositor: {processor}	图像合成器：{processor}
+	Installed version: {version}	已安装版本：{version}
+	Monitor profile: {profile}	显示器配置文件：{profile}
+	PhotoCraft {version} is available.	PhotoCraft {version} 现已可用。
+	Preferences were reset: {error}	首选项已复位：{error}
+	Printed to {path}	已打印到 {path}
+	Quit {app}	退出 {app}
+	Recovered {name}	已恢复 {name}
+	Saved {path}; image assets: {n} in {dir}	已存储 {path}；已在 {dir} 中生成 {n} 个图像资源
+	The document does not have an embedded colour profile. Working space: {working}.	此文档未嵌入颜色配置文件。工作空间：{working}。
+	The keyboard shortcuts were not saved: {error}	键盘快捷键未能存储：{error}
+	The preference could not be saved: {error}	无法存储首选项：{error}
+	This session: {reason}	本次会话：{reason}
+	Window renderer: {renderer}	窗口渲染器：{renderer}
+	{index} of {total}	第 {index} 项，共 {total} 项
+	{message} (notes: {n}; {warning})	{message}（备注：{n}；{warning}）
+	{preset}, {tool}	{preset}，{tool}
+	{shortcut} assigned.	已分配 {shortcut}。
+@plural	Imported {n} brush from {file}|Imported {n} brushes from {file}	已从 {file} 导入 {n} 个画笔
+@plural	Imported {n} gradient from {file}|Imported {n} gradients from {file}	已从 {file} 导入 {n} 个渐变
+@plural	Imported {n} pattern from {file}|Imported {n} patterns from {file}	已从 {file} 导入 {n} 个图案
+@plural	The brush group “{group}” already has {n} brush of yours.|The brush group “{group}” already has {n} brushes of yours.	画笔组“{group}”中已有您添加的 {n} 个画笔。
+@plural	The gradient group “{group}” already exists ({n} gradient).|The gradient group “{group}” already exists ({n} gradients).	渐变组“{group}”已存在（{n} 个渐变）。
+@plural	{n} document|{n} documents	{n} 个文档
+@plural	{n} pixel|{n} pixels	{n} 个像素
+@plural	{what}: {n} Image Assets output failed|{what}: {n} Image Assets outputs failed	{what}：{n} 个图像资源输出失败
+cameraRaw	Canceled {label}	已取消{label}
+cameraRaw	Cancelled {label}	已取消{label}
+cameraRaw	Developing {name}	正在处理 {name}
+cameraRaw	Opened {name}	已打开 {name}
+cameraRaw	RAW Develop Filter ({layer})	RAW 显影滤镜（{layer}）
+	Apply {filter}	应用{filter}
+	Couldn't install the {language} Language pack: {error}	无法安装{language}语言包：{error}
+	Couldn't remove the {language} Language pack: {error}	无法移除{language}语言包：{error}
+	Media: {width} × {length} mm.	介质：{width} × {length} 毫米。
+	Not found: {path}	未找到：{path}
+	Paths: {paths}. Cut: {cut} mm. Travel: {travel} mm. About {minutes} min at {speed} mm/s.	路径：{paths} 条。切割：{cut} 毫米。空行程：{travel} 毫米。以 {speed} 毫米/秒运行约需 {minutes} 分钟。
+	Printers are ready. Selected printer: {printer}.	打印机已就绪。所选打印机：{printer}。
+	Target {row}	目标 {row}
+	The {language} Language pack is installed.	已安装{language}语言包。
+	{row} swatch	第 {row} 个色板
+@msg	Cannot move {name} {_1}	无法移动 {name}：{_1}
+@msg	Cannot select {name} {_1}	无法选择 {name}：{_1}
+@msg	Saved {name}	已存储 {name}
+@msg	`events` lists `{shown}` twice	`events` 中重复列出了 `{shown}`
+@msg	`fields` holds {_1} items; at most {most}	`fields` 含有 {_1} 项；最多允许 {most} 项
+@msg	artboardLayout must be {{layout?, columns?, rows?, spacing?, rightToLeft?}}	artboardLayout 必须为 {{layout?, columns?, rows?, spacing?, rightToLeft?}}
+@msg	artboardLayout must be {{layout?, columns?, spacing?, rightToLeft?}}	artboardLayout 必须为 {{layout?, columns?, spacing?, rightToLeft?}}
+@msg	bad {key} {v}	无效的 {key}：{v}
+@msg	cannot destructure {what}	无法解构 {what}
+@msg	cannot {what} a revoked proxy	无法对已撤销的代理执行 {what}
+@msg	each set must be {{name, cannotStart?, cannotEnd?, hanging?, inseparable?}}	每个集合必须为 {{name, cannotStart?, cannotEnd?, hanging?, inseparable?}}
+@msg	give sets: [{{name, cannotStart?, cannotEnd?, hanging?, inseparable?}}…]	请提供 sets：[{{name, cannotStart?, cannotEnd?, hanging?, inseparable?}}…]
+@msg	id {_1} {message}	标识 {_1}：{message}
+@msg	imageCapture cannot write over a file that has other hard links: {shown}	imageCapture 无法覆盖具有其他硬链接的文件：{shown}
+@msg	imageCapture cannot write over an open document or a file it links: {shown}	imageCapture 无法覆盖已打开的文档或其链接的文件：{shown}
+@msg	module file not found: {specifier}	未找到模块文件：{specifier}
+@msg	module specifier '{specifier}' {why}	模块标识符 '{specifier}'：{why}
+@msg	no field {field}	不存在字段 {field}
+@msg	not a tracing presets file: {why}	这不是描摹预设文件：{why}
+@msg	nothing to draw: {why}	没有可绘制的内容：{why}
+@msg	select two or more circles to bridge: {why}	请选择两个或更多圆以创建桥接：{why}
+@msg	show: the dialog's description {what}	show：对话框描述{what}
+@msg	the file's {added} new presets would make more than {TRACE_PRESET_MAX_COUNT} saved tracing presets: delete some first	此文件新增的 {added} 个预设将使已存储的描摹预设超过 {TRACE_PRESET_MAX_COUNT} 个：请先删除部分预设
+@msg	the proxy's {trap} trap {why}	代理的 {trap} 拦截器：{why}
+@msg	this is not a {what}	这不是 {what}
+@msg	unknown parameter `{key}`; the command takes: {only}	未知参数 `{key}`；此命令接受：{only}
+@msg	unknown parameter `{within}settings.{format}`; {why}	未知参数 `{within}settings.{format}`；{why}
+@msg	{kind} {field} `{s}`: {allowed}	{kind} {field} `{s}`：{allowed}
+@msg	{noun} {_1} cannot be distorted this way: it is being edited flat in Edit Text	无法以此方式扭曲 {noun} {_1}：它正在“编辑文本”中进行平面编辑
+@msg	{noun} {_1} cannot be distorted this way: its corners would be too close together for a perspective map	无法以此方式扭曲 {noun} {_1}：角点过于接近，无法进行透视映射
+@msg	{noun} {_1} cannot be distorted this way: its corners would cross the warp's horizon	无法以此方式扭曲 {noun} {_1}：角点将跨过变形的地平线
+@msg	{noun} {_1} cannot be distorted this way: its corners would not make a convex shape	无法以此方式扭曲 {noun} {_1}：角点无法构成凸形
+@msg	“{name}” asks for a heavy budget (each run up to {minutes} minutes and {times} times the usual instructions): a person has to approve it in the desktop app, or pass `allowHeavy: true` in a session started with --allow-plugin-grants	“{name}”请求较高的运行预算（每次最多 {minutes} 分钟，指令数为通常的 {times} 倍）：需要在桌面应用中由用户批准，或在以 --allow-plugin-grants 启动的会话中传入 `allowHeavy: true`
+@plural	{n} byte|{n} bytes	{n} 字节
+	Couldn't write recovery data: {error}	无法写入恢复数据：{error}
+	Default: {chord}	默认：{chord}
+	Embedded images: {embedded}	嵌入图像：{embedded}
+	I, II, III, IV...	I, II, III, IV...
+	Imported {count} shortcuts from “{set}”; {unmatched} items not matched, {unreadable} unreadable.	已从“{set}”导入 {count} 个快捷键；{unmatched} 项未匹配，{unreadable} 项无法读取。
+	Key: {key}	按键：{key}
+	New shortcut: {chord}	新快捷键：{chord}
+	Opening {name}…	正在打开 {name}…
+	Story {story} ← story {parent}	文章 {story} ← 文章 {parent}
+	i, ii, iii, iv...	i, ii, iii, iv...
+	taken by {label}	已由{label}占用
+	{chord} (Default)	{chord}（默认）
+	{chord} (press again for a double press)	{chord}（再次按下可设置为双击）
+	{label} (Changed)	{label}（已更改）
+	{label} (cycles)	{label}（循环）
+	{label}: press keys	{label}：请按键
+	{menu} Menu	{menu}菜单
+	{panel} Panel	{panel}面板
+	Asset Tags	资源标签
+	Audio Data	音频数据
+	DICOM	DICOM
+	GPS Data	GPS 数据
+	IPTC	IPTC
+	IPTC Extension	IPTC 扩展
+	Inactive Artboard	非当前画板
+	Origin	原点
+	Video Data	视频数据
+	Arrow Scale	箭头缩放
+	BMP	BMP
+	CMX	CMX
+	CR80 Card	CR80 卡片
+	DWG	DWG
+	DXF	DXF
+	Detailed Color	详细颜色
+	EMF	EMF
+	EPS	EPS
+	Extension	扩展
+	Flat Color	纯色
+	GIF	GIF
+	Gray Tones	灰色色调
+	HP-GL	HP-GL
+	Ink Lines	墨线
+	JPEG	JPEG
+	Line Weight	线宽
+	PDF-compatible .ai	兼容 PDF 的 .ai
+	PDF-compatible .ait template	兼容 PDF 的 .ait 模板
+	PICT	PICT
+	PNG	PNG
+	PNG-8	PNG-8
+	PSD	PSD
+	PageMaker	PageMaker
+	RTF	RTF
+	SVG	SVG
+	SVG Compressed	压缩 SVG
+	TIFF	TIFF
+	Targa	Targa
+	VectorCraft Template	VectorCraft 模板
+	WMF	WMF
+	Wide	宽
+	Word	Word
+	Word 97-2003	Word 97-2003
+	legacy .ai (version 7)	旧版 .ai（版本 7）
+	A linked text file can't be relinked in the browser	无法在浏览器中重新链接文本文件
+	Add at least one version.	请至少添加一个版本。
+	Choose the folder holding the moved graphics	请选择移动后的图形所在的文件夹
+	Copy the file into the document	将文件拷贝到文档中
+	DesignCraft Updates	DesignCraft 更新
+	Export to Folder	导出到文件夹
+	Exported {n} files	已导出 {n} 个文件
+	Font Style	字体样式
+	Form Field Type	表单字段类型
+	InDesign Shortcut Set (Show Set text)	InDesign 快捷键集（显示集文本）
+	Ink Limit	油墨限制
+	Keep the graphic in a file and link to it	保留外部图形文件并建立链接
+	On Release Action	释放时动作
+	Saved to {path}	已存储到 {path}
+	Separating…	正在分色…
+	Shows the plates the exported PDF prints.	显示导出的 PDF 将打印的色版。
+	Transition	过渡
+	Update check is not supported in the web browser.	网页浏览器不支持检查更新。
+	not separated	未分色
+	Open as Smart Object…	打开为智能对象…
+	Load Multiple DICOM Files…	载入多个 DICOM 文件…
+	Convert to Frame	转换为框架
+	Copy CSS	拷贝 CSS
+	Artboard Names	画板名称

@@ -1,0 +1,83 @@
+name: Windows release
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: windows-release
+  cancel-in-progress: false
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Validate catalogs
+        run: python3 scripts/validate.py --release
+      - name: Prepare draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          tag="v$(python3 -c 'import json;print(json.load(open("manifest.json"))["release"])')"
+          if gh release view "$tag" --json isDraft > /tmp/release-state.json 2>/dev/null; then
+            python3 -c 'import json; assert json.load(open("/tmp/release-state.json"))["isDraft"], "Release already published; bump manifest.release"'
+          else
+            gh release create "$tag" --draft --target "${{ github.sha }}" --title "ArtCraft 简体中文补丁 $tag" --notes-file docs/release-notes.md
+          fi
+  build:
+    needs: draft
+    runs-on: windows-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        app: [photocraft, vectorcraft, designcraft]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Install pinned Rust
+        shell: pwsh
+        run: rustup toolchain install 1.95.0 --profile minimal --no-self-update
+      - name: Build localized application
+        shell: pwsh
+        run: ./scripts/build.ps1 -Apps '${{ matrix.app }}'
+      - name: Verify version and package
+        shell: pwsh
+        run: |
+          $m = Get-Content ./manifest.json -Raw | ConvertFrom-Json
+          $app = '${{ matrix.app }}'
+          $binary = "./dist/$app/$app.exe"
+          if ((Get-Item $binary).VersionInfo.ProductVersion -ne $m.apps.$app.version) { throw 'Binary version mismatch' }
+          python -B ./scripts/package_patch.py $app
+          if ($LASTEXITCODE -ne 0) { throw 'Packaging failed' }
+      - name: Upload draft attachments
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $m = Get-Content ./manifest.json -Raw | ConvertFrom-Json
+          $files = @(Get-ChildItem ./dist/packages -File | ForEach-Object FullName)
+          gh release upload "v$($m.release)" @files --clobber
+          if ($LASTEXITCODE -ne 0) { throw 'Draft upload failed' }
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Verify attachments and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          tag="v$(python3 -c 'import json;print(json.load(open("manifest.json"))["release"])')"
+          gh release download "$tag" --pattern '*.zip.sha256' --dir checksums
+          python3 - <<'PY'
+          from pathlib import Path
+          files=sorted(Path('checksums').glob('*.zip.sha256'))
+          assert len(files)==3, 'Expected one checksum for each application'
+          Path('SHA256SUMS.txt').write_text(''.join(p.read_text() for p in files),encoding='ascii')
+          PY
+          gh release upload "$tag" SHA256SUMS.txt --clobber
+          gh release edit "$tag" --draft=false --latest
