@@ -1,15 +1,35 @@
 name: Windows release
 on:
   workflow_dispatch:
+    inputs:
+      app:
+        description: Applications to build; select one to complete an existing draft
+        type: choice
+        default: all
+        options: [all, photocraft, vectorcraft, designcraft]
 permissions:
   contents: write
 concurrency:
-  group: windows-release
+  group: windows-release-v2
   cancel-in-progress: false
 jobs:
   draft:
     runs-on: ubuntu-latest
+    outputs:
+      apps: ${{ steps.matrix.outputs.apps }}
     steps:
+      - id: matrix
+        env:
+          SELECTED_APP: ${{ inputs.app || 'all' }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          app=os.environ['SELECTED_APP']
+          allowed=['photocraft','vectorcraft','designcraft']
+          assert app=='all' or app in allowed
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('apps='+json.dumps(allowed if app=='all' else [app])+'\n')
+          PY
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Validate catalogs
         run: python3 scripts/validate.py --release
@@ -21,6 +41,7 @@ jobs:
           tag="v$(python3 -c 'import json;print(json.load(open("manifest.json"))["release"])')"
           if gh release view "$tag" --json isDraft > /tmp/release-state.json 2>/dev/null; then
             python3 -c 'import json; assert json.load(open("/tmp/release-state.json"))["isDraft"], "Release already published; bump manifest.release"'
+            gh release edit "$tag" --target "${{ github.sha }}"
           else
             gh release create "$tag" --draft --target "${{ github.sha }}" --title "ArtCraft 简体中文补丁 $tag" --notes-file docs/release-notes.md
           fi
@@ -31,7 +52,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        app: [photocraft, vectorcraft, designcraft]
+        app: ${{ fromJSON(needs.draft.outputs.apps) }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -76,7 +97,10 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
           files=sorted(Path('checksums').glob('*.zip.sha256'))
-          assert len(files)==3, 'Expected one checksum for each application'
+          import json
+          manifest=json.loads(Path('manifest.json').read_text())
+          expected={f"{app}-{spec['version']}-zh-cn-{manifest['release']}-windows-x64.zip.sha256" for app,spec in manifest['apps'].items()}
+          assert {p.name for p in files}==expected, 'Expected a matching checksum for every application'
           Path('SHA256SUMS.txt').write_text(''.join(p.read_text() for p in files),encoding='ascii')
           PY
           gh release upload "$tag" SHA256SUMS.txt --clobber

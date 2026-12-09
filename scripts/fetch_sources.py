@@ -31,5 +31,5 @@ if __name__ == '__main__':
             raise ValueError(f'Unknown app: {app}')
         fetch(MANIFEST['apps'][app]['source'])
         fetch(MANIFEST['apps'][app]['fonts'])
-    if 'photocraft' in apps:
-        fetch(MANIFEST['i18n'])
+    # craft-proof in VectorCraft also embeds the shared language-data directory.
+    fetch(MANIFEST['i18n'])
